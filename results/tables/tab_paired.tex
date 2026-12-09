@@ -1,0 +1,25 @@
+\begin{table*}
+\caption{Paired differences from the proposed model on the confirmation set, seed 0.}
+\label{tab:paired}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{llcc}
+\toprule
+Metric & Comparison & Diff. [95\% CI] & $p_{\mathrm{Holm}}$ \\
+\midrule
+Macro-F1 & CLIP projection & +0.117 [+0.112, +0.122] & $\le0.005$ \\
+ & CLIP last layer & +0.104 [+0.099, +0.109] & $\le0.005$ \\
+ & CLIP and forensic statistics & 0.000 [$-$0.002, 0.000] & 0.340 \\
+ & Forensic boosting & +0.418 [+0.411, +0.425] & $\le0.005$ \\
+ & ResNet-18 & +0.144 [+0.138, +0.150] & $\le0.005$ \\
+\midrule
+AUROC & CLIP projection & +0.0252 [+0.0232, +0.0270] & $\le0.005$ \\
+ & CLIP last layer & +0.0212 [+0.0195, +0.0229] & $\le0.005$ \\
+ & CLIP and forensic statistics & 0.0000 [0.0000, 0.0000] & 0.800 \\
+ & Forensic boosting & +0.2404 [+0.2336, +0.2472] & $\le0.005$ \\
+ & ResNet-18 & +0.0637 [+0.0601, +0.0675] & $\le0.005$ \\
+
+\bottomrule
+\end{tabular}
+\end{table*}

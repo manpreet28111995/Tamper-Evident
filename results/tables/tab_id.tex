@@ -1,0 +1,21 @@
+\begin{table*}
+\caption{In-distribution results on the confirmation set (mean and standard deviation over five seeds).}
+\label{tab:id}
+\centering
+\small
+\begin{tabular}{lccccc}
+\toprule
+Model & Macro-F1 & AUROC & TPR at 1\% FPR & ECE before & ECE after \\
+\midrule
+CLIP projection, linear probe & 0.816 $\pm$ 0.001 & 0.970 $\pm$ 0.000 & 0.681 $\pm$ 0.010 & 0.010 $\pm$ 0.001 & 0.006 $\pm$ 0.001 \\
+CLIP last layer & 0.829 $\pm$ 0.001 & 0.974 $\pm$ 0.000 & 0.728 $\pm$ 0.006 & 0.025 $\pm$ 0.001 & 0.005 $\pm$ 0.001 \\
+CLIP layers 6, 8, 10, 12 (proposed) & 0.935 $\pm$ 0.001 & 0.995 $\pm$ 0.000 & 0.924 $\pm$ 0.004 & 0.009 $\pm$ 0.001 & 0.005 $\pm$ 0.001 \\
+CLIP layers and forensic statistics & 0.935 $\pm$ 0.001 & 0.995 $\pm$ 0.000 & 0.923 $\pm$ 0.004 & 0.009 $\pm$ 0.001 & 0.006 $\pm$ 0.001 \\
+Forensic statistics, boosting & 0.515 $\pm$ 0.001 & 0.753 $\pm$ 0.002 & 0.084 $\pm$ 0.009 & 0.015 $\pm$ 0.005 & 0.013 $\pm$ 0.002 \\
+ResNet-18, fine-tuned (one seed) & 0.790 & 0.932 & 0.500 & 0.010 & 0.020 \\
+\midrule
+Header fields, raw files (control) & 0.517 $\pm$ 0.002 & 1.000 $\pm$ 0.000 & 1.000 $\pm$ 0.000 & 0.029 $\pm$ 0.002 & 0.019 $\pm$ 0.003 \\
+Colour and size statistics (control) & 0.386 $\pm$ 0.003 & 0.625 $\pm$ 0.003 & 0.032 $\pm$ 0.001 & 0.023 $\pm$ 0.003 & 0.020 $\pm$ 0.004 \\
+\bottomrule
+\end{tabular}
+\end{table*}

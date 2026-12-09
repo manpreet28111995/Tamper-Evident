@@ -1,0 +1,3117 @@
+{
+ "clip_proj": {
+  "1": {
+   "0": {
+    "T": 1.1152492761611938,
+    "det_auroc_unseen_vs_real": 0.8492313750000001,
+    "det_tpr_unseen_at_5pct_fpr": 0.4415,
+    "det_real_fpr_test_at_5pct": 0.051,
+    "det_tpr_unseen_at_1pct_fpr": 0.174,
+    "det_real_fpr_test_at_1pct": 0.0055,
+    "pred_as_real_rate": 0.3725,
+    "closed_confident_misattr_rate": 0.188,
+    "closed_misattr_rate": 0.6275,
+    "known_macro_f1": 0.7944041534509624,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.5643969583333333,
+     "unknown_accept_rate": 0.919,
+     "known_accept_rate": 0.9511666666666667,
+     "accepted_misattr_rate": 0.58,
+     "known_macro_f1_accepted": 0.8145512332817875
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.5675115833333333,
+     "unknown_accept_rate": 0.918,
+     "known_accept_rate": 0.9503333333333334,
+     "accepted_misattr_rate": 0.579,
+     "known_macro_f1_accepted": 0.8149315834888565
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.66640675,
+     "unknown_accept_rate": 0.9145,
+     "known_accept_rate": 0.9455,
+     "accepted_misattr_rate": 0.576,
+     "known_macro_f1_accepted": 0.8158297387592314
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.6245695416666667,
+     "unknown_accept_rate": 0.923,
+     "known_accept_rate": 0.952,
+     "accepted_misattr_rate": 0.578,
+     "known_macro_f1_accepted": 0.7965981533657271
+    },
+    "seconds": 2.746699094772339
+   },
+   "1": {
+    "T": 1.1197313070297241,
+    "det_auroc_unseen_vs_real": 0.8459162499999999,
+    "det_tpr_unseen_at_5pct_fpr": 0.4425,
+    "det_real_fpr_test_at_5pct": 0.0515,
+    "det_tpr_unseen_at_1pct_fpr": 0.207,
+    "det_real_fpr_test_at_1pct": 0.0115,
+    "pred_as_real_rate": 0.3675,
+    "closed_confident_misattr_rate": 0.1865,
+    "closed_misattr_rate": 0.6325,
+    "known_macro_f1": 0.7913141498839842,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.5650795833333333,
+     "unknown_accept_rate": 0.917,
+     "known_accept_rate": 0.9496666666666667,
+     "accepted_misattr_rate": 0.5755,
+     "known_macro_f1_accepted": 0.8089854824856482
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.5682606250000001,
+     "unknown_accept_rate": 0.9165,
+     "known_accept_rate": 0.9503333333333334,
+     "accepted_misattr_rate": 0.576,
+     "known_macro_f1_accepted": 0.8088504007634256
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.665872,
+     "unknown_accept_rate": 0.9135,
+     "known_accept_rate": 0.949,
+     "accepted_misattr_rate": 0.5735,
+     "known_macro_f1_accepted": 0.8092770354503558
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.61730725,
+     "unknown_accept_rate": 0.919,
+     "known_accept_rate": 0.9478333333333333,
+     "accepted_misattr_rate": 0.5845,
+     "known_macro_f1_accepted": 0.7917255773458529
+    },
+    "seconds": 2.7851109504699707
+   },
+   "2": {
+    "T": 1.105755090713501,
+    "det_auroc_unseen_vs_real": 0.85333225,
+    "det_tpr_unseen_at_5pct_fpr": 0.4395,
+    "det_real_fpr_test_at_5pct": 0.0525,
+    "det_tpr_unseen_at_1pct_fpr": 0.2035,
+    "det_real_fpr_test_at_1pct": 0.0125,
+    "pred_as_real_rate": 0.3615,
+    "closed_confident_misattr_rate": 0.191,
+    "closed_misattr_rate": 0.6385,
+    "known_macro_f1": 0.7886809730781362,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.5720445,
+     "unknown_accept_rate": 0.925,
+     "known_accept_rate": 0.9486666666666667,
+     "accepted_misattr_rate": 0.589,
+     "known_macro_f1_accepted": 0.8075049605558967
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.5752285833333333,
+     "unknown_accept_rate": 0.9185,
+     "known_accept_rate": 0.9493333333333334,
+     "accepted_misattr_rate": 0.5865,
+     "known_macro_f1_accepted": 0.8070283685224791
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.6766082083333333,
+     "unknown_accept_rate": 0.902,
+     "known_accept_rate": 0.9435,
+     "accepted_misattr_rate": 0.5765,
+     "known_macro_f1_accepted": 0.8074698096995555
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.6181517083333333,
+     "unknown_accept_rate": 0.941,
+     "known_accept_rate": 0.9523333333333334,
+     "accepted_misattr_rate": 0.6015,
+     "known_macro_f1_accepted": 0.7914042009206622
+    },
+    "seconds": 2.4327709674835205
+   },
+   "3": {
+    "T": 1.125232458114624,
+    "det_auroc_unseen_vs_real": 0.83713475,
+    "det_tpr_unseen_at_5pct_fpr": 0.42,
+    "det_real_fpr_test_at_5pct": 0.0555,
+    "det_tpr_unseen_at_1pct_fpr": 0.1925,
+    "det_real_fpr_test_at_1pct": 0.0125,
+    "pred_as_real_rate": 0.3925,
+    "closed_confident_misattr_rate": 0.1795,
+    "closed_misattr_rate": 0.6075,
+    "known_macro_f1": 0.7832371437700698,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.552082375,
+     "unknown_accept_rate": 0.9185,
+     "known_accept_rate": 0.9468333333333333,
+     "accepted_misattr_rate": 0.56,
+     "known_macro_f1_accepted": 0.8036625748214975
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.5549720416666667,
+     "unknown_accept_rate": 0.915,
+     "known_accept_rate": 0.947,
+     "accepted_misattr_rate": 0.5575,
+     "known_macro_f1_accepted": 0.8038066330570022
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.6460201666666667,
+     "unknown_accept_rate": 0.916,
+     "known_accept_rate": 0.943,
+     "accepted_misattr_rate": 0.5595,
+     "known_macro_f1_accepted": 0.8029005568885766
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.6180797916666667,
+     "unknown_accept_rate": 0.925,
+     "known_accept_rate": 0.948,
+     "accepted_misattr_rate": 0.5615,
+     "known_macro_f1_accepted": 0.7876993283378547
+    },
+    "seconds": 2.373398780822754
+   },
+   "4": {
+    "T": 1.1120673418045044,
+    "det_auroc_unseen_vs_real": 0.8576038750000001,
+    "det_tpr_unseen_at_5pct_fpr": 0.439,
+    "det_real_fpr_test_at_5pct": 0.0435,
+    "det_tpr_unseen_at_1pct_fpr": 0.189,
+    "det_real_fpr_test_at_1pct": 0.0065,
+    "pred_as_real_rate": 0.363,
+    "closed_confident_misattr_rate": 0.1955,
+    "closed_misattr_rate": 0.637,
+    "known_macro_f1": 0.7936998397070214,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.5588332916666666,
+     "unknown_accept_rate": 0.9225,
+     "known_accept_rate": 0.947,
+     "accepted_misattr_rate": 0.592,
+     "known_macro_f1_accepted": 0.8107645679446113
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.5614517083333334,
+     "unknown_accept_rate": 0.922,
+     "known_accept_rate": 0.9486666666666667,
+     "accepted_misattr_rate": 0.592,
+     "known_macro_f1_accepted": 0.8101081350038727
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.6503127083333333,
+     "unknown_accept_rate": 0.9155,
+     "known_accept_rate": 0.9468333333333333,
+     "accepted_misattr_rate": 0.583,
+     "known_macro_f1_accepted": 0.8097727030418125
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.63855325,
+     "unknown_accept_rate": 0.922,
+     "known_accept_rate": 0.9548333333333333,
+     "accepted_misattr_rate": 0.584,
+     "known_macro_f1_accepted": 0.7964437671850902
+    },
+    "seconds": 2.7866709232330322
+   }
+  },
+  "2": {
+   "0": {
+    "T": 1.1042534112930298,
+    "det_auroc_unseen_vs_real": 0.956173,
+    "det_tpr_unseen_at_5pct_fpr": 0.8035,
+    "det_real_fpr_test_at_5pct": 0.051,
+    "det_tpr_unseen_at_1pct_fpr": 0.6185,
+    "det_real_fpr_test_at_1pct": 0.0105,
+    "pred_as_real_rate": 0.121,
+    "closed_confident_misattr_rate": 0.6015,
+    "closed_misattr_rate": 0.879,
+    "known_macro_f1": 0.9088575920220091,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.5589672083333334,
+     "unknown_accept_rate": 0.914,
+     "known_accept_rate": 0.9503333333333334,
+     "accepted_misattr_rate": 0.8255,
+     "known_macro_f1_accepted": 0.9278771934313252
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.5595775416666666,
+     "unknown_accept_rate": 0.9115,
+     "known_accept_rate": 0.952,
+     "accepted_misattr_rate": 0.8235,
+     "known_macro_f1_accepted": 0.9266276036249265
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.59401125,
+     "unknown_accept_rate": 0.865,
+     "known_accept_rate": 0.9515,
+     "accepted_misattr_rate": 0.786,
+     "known_macro_f1_accepted": 0.9251502056539868
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.589688875,
+     "unknown_accept_rate": 0.933,
+     "known_accept_rate": 0.9508333333333333,
+     "accepted_misattr_rate": 0.8185,
+     "known_macro_f1_accepted": 0.9107123049284146
+    },
+    "seconds": 2.380659818649292
+   },
+   "1": {
+    "T": 1.084497094154358,
+    "det_auroc_unseen_vs_real": 0.9573137500000001,
+    "det_tpr_unseen_at_5pct_fpr": 0.806,
+    "det_real_fpr_test_at_5pct": 0.0505,
+    "det_tpr_unseen_at_1pct_fpr": 0.6265,
+    "det_real_fpr_test_at_1pct": 0.0125,
+    "pred_as_real_rate": 0.104,
+    "closed_confident_misattr_rate": 0.6085,
+    "closed_misattr_rate": 0.896,
+    "known_macro_f1": 0.9127900675091402,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.5481490416666667,
+     "unknown_accept_rate": 0.9245,
+     "known_accept_rate": 0.955,
+     "accepted_misattr_rate": 0.8435,
+     "known_macro_f1_accepted": 0.9285623903873031
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.5485567083333334,
+     "unknown_accept_rate": 0.9215,
+     "known_accept_rate": 0.9545,
+     "accepted_misattr_rate": 0.8405,
+     "known_macro_f1_accepted": 0.9286890971559029
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.5768972083333334,
+     "unknown_accept_rate": 0.8805,
+     "known_accept_rate": 0.9538333333333333,
+     "accepted_misattr_rate": 0.805,
+     "known_macro_f1_accepted": 0.9246459002143753
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.58329425,
+     "unknown_accept_rate": 0.9405,
+     "known_accept_rate": 0.9505,
+     "accepted_misattr_rate": 0.8435,
+     "known_macro_f1_accepted": 0.9141001598426689
+    },
+    "seconds": 2.5421531200408936
+   },
+   "2": {
+    "T": 1.0620651245117188,
+    "det_auroc_unseen_vs_real": 0.9615265000000002,
+    "det_tpr_unseen_at_5pct_fpr": 0.8115,
+    "det_real_fpr_test_at_5pct": 0.0465,
+    "det_tpr_unseen_at_1pct_fpr": 0.629,
+    "det_real_fpr_test_at_1pct": 0.0075,
+    "pred_as_real_rate": 0.107,
+    "closed_confident_misattr_rate": 0.627,
+    "closed_misattr_rate": 0.893,
+    "known_macro_f1": 0.9081148713760062,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.5442208749999999,
+     "unknown_accept_rate": 0.928,
+     "known_accept_rate": 0.9468333333333333,
+     "accepted_misattr_rate": 0.851,
+     "known_macro_f1_accepted": 0.9300288362432104
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.5444727500000001,
+     "unknown_accept_rate": 0.926,
+     "known_accept_rate": 0.9465,
+     "accepted_misattr_rate": 0.85,
+     "known_macro_f1_accepted": 0.9303550543545972
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.5718776666666666,
+     "unknown_accept_rate": 0.8875,
+     "known_accept_rate": 0.9481666666666667,
+     "accepted_misattr_rate": 0.814,
+     "known_macro_f1_accepted": 0.923249105249082
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.588217375,
+     "unknown_accept_rate": 0.9385,
+     "known_accept_rate": 0.9576666666666667,
+     "accepted_misattr_rate": 0.841,
+     "known_macro_f1_accepted": 0.9107168635824076
+    },
+    "seconds": 2.2662899494171143
+   },
+   "3": {
+    "T": 1.1027662754058838,
+    "det_auroc_unseen_vs_real": 0.95919075,
+    "det_tpr_unseen_at_5pct_fpr": 0.8095,
+    "det_real_fpr_test_at_5pct": 0.063,
+    "det_tpr_unseen_at_1pct_fpr": 0.6065,
+    "det_real_fpr_test_at_1pct": 0.0085,
+    "pred_as_real_rate": 0.1085,
+    "closed_confident_misattr_rate": 0.5875,
+    "closed_misattr_rate": 0.8915,
+    "known_macro_f1": 0.9073021608281947,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.5634929583333333,
+     "unknown_accept_rate": 0.9135,
+     "known_accept_rate": 0.9491666666666667,
+     "accepted_misattr_rate": 0.8345,
+     "known_macro_f1_accepted": 0.927322792926161
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.5640327083333333,
+     "unknown_accept_rate": 0.9115,
+     "known_accept_rate": 0.9486666666666667,
+     "accepted_misattr_rate": 0.8335,
+     "known_macro_f1_accepted": 0.9274769519472098
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.5934014166666667,
+     "unknown_accept_rate": 0.879,
+     "known_accept_rate": 0.9541666666666667,
+     "accepted_misattr_rate": 0.8045,
+     "known_macro_f1_accepted": 0.9211042745903114
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.5905922916666666,
+     "unknown_accept_rate": 0.928,
+     "known_accept_rate": 0.9513333333333334,
+     "accepted_misattr_rate": 0.829,
+     "known_macro_f1_accepted": 0.9077600579924209
+    },
+    "seconds": 2.1156671047210693
+   },
+   "4": {
+    "T": 1.130842685699463,
+    "det_auroc_unseen_vs_real": 0.95927725,
+    "det_tpr_unseen_at_5pct_fpr": 0.781,
+    "det_real_fpr_test_at_5pct": 0.04,
+    "det_tpr_unseen_at_1pct_fpr": 0.5805,
+    "det_real_fpr_test_at_1pct": 0.0075,
+    "pred_as_real_rate": 0.1145,
+    "closed_confident_misattr_rate": 0.5635,
+    "closed_misattr_rate": 0.8855,
+    "known_macro_f1": 0.912856147372488,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.5752238333333334,
+     "unknown_accept_rate": 0.9075,
+     "known_accept_rate": 0.9436666666666667,
+     "accepted_misattr_rate": 0.822,
+     "known_macro_f1_accepted": 0.9346825059268253
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.57588975,
+     "unknown_accept_rate": 0.9015,
+     "known_accept_rate": 0.9438333333333333,
+     "accepted_misattr_rate": 0.819,
+     "known_macro_f1_accepted": 0.9347110599491205
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.5998219166666666,
+     "unknown_accept_rate": 0.857,
+     "known_accept_rate": 0.9516666666666667,
+     "accepted_misattr_rate": 0.779,
+     "known_macro_f1_accepted": 0.9257565704520312
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.5877749166666666,
+     "unknown_accept_rate": 0.935,
+     "known_accept_rate": 0.9576666666666667,
+     "accepted_misattr_rate": 0.828,
+     "known_macro_f1_accepted": 0.9140140527491235
+    },
+    "seconds": 2.1210036277770996
+   }
+  },
+  "3": {
+   "0": {
+    "T": 1.0877139568328857,
+    "det_auroc_unseen_vs_real": 0.91739025,
+    "det_tpr_unseen_at_5pct_fpr": 0.646,
+    "det_real_fpr_test_at_5pct": 0.0505,
+    "det_tpr_unseen_at_1pct_fpr": 0.445,
+    "det_real_fpr_test_at_1pct": 0.0085,
+    "pred_as_real_rate": 0.2535,
+    "closed_confident_misattr_rate": 0.4975,
+    "closed_misattr_rate": 0.7465,
+    "known_macro_f1": 0.9115027527324213,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.5948538750000001,
+     "unknown_accept_rate": 0.912,
+     "known_accept_rate": 0.9443333333333334,
+     "accepted_misattr_rate": 0.701,
+     "known_macro_f1_accepted": 0.932333357238844
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.5940874583333333,
+     "unknown_accept_rate": 0.912,
+     "known_accept_rate": 0.945,
+     "accepted_misattr_rate": 0.7005,
+     "known_macro_f1_accepted": 0.9318586557408565
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.5050667083333333,
+     "unknown_accept_rate": 0.9455,
+     "known_accept_rate": 0.9493333333333334,
+     "accepted_misattr_rate": 0.71,
+     "known_macro_f1_accepted": 0.9264670100009372
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.6139804583333335,
+     "unknown_accept_rate": 0.9225,
+     "known_accept_rate": 0.9506666666666667,
+     "accepted_misattr_rate": 0.697,
+     "known_macro_f1_accepted": 0.9126264145975158
+    },
+    "seconds": 2.6454501152038574
+   },
+   "1": {
+    "T": 1.0815887451171875,
+    "det_auroc_unseen_vs_real": 0.9147317500000001,
+    "det_tpr_unseen_at_5pct_fpr": 0.655,
+    "det_real_fpr_test_at_5pct": 0.0505,
+    "det_tpr_unseen_at_1pct_fpr": 0.4935,
+    "det_real_fpr_test_at_1pct": 0.014,
+    "pred_as_real_rate": 0.265,
+    "closed_confident_misattr_rate": 0.4935,
+    "closed_misattr_rate": 0.735,
+    "known_macro_f1": 0.9144888811099351,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.6025969583333334,
+     "unknown_accept_rate": 0.919,
+     "known_accept_rate": 0.955,
+     "accepted_misattr_rate": 0.6915,
+     "known_macro_f1_accepted": 0.9330512848409808
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.6020067916666666,
+     "unknown_accept_rate": 0.9205,
+     "known_accept_rate": 0.9556666666666667,
+     "accepted_misattr_rate": 0.6915,
+     "known_macro_f1_accepted": 0.932926490852665
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.5225230833333333,
+     "unknown_accept_rate": 0.9515,
+     "known_accept_rate": 0.9608333333333333,
+     "accepted_misattr_rate": 0.706,
+     "known_macro_f1_accepted": 0.9273472066523123
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.6113012083333333,
+     "unknown_accept_rate": 0.922,
+     "known_accept_rate": 0.9546666666666667,
+     "accepted_misattr_rate": 0.687,
+     "known_macro_f1_accepted": 0.9153244701850592
+    },
+    "seconds": 1.995823621749878
+   },
+   "2": {
+    "T": 1.1038532257080078,
+    "det_auroc_unseen_vs_real": 0.9126122499999998,
+    "det_tpr_unseen_at_5pct_fpr": 0.643,
+    "det_real_fpr_test_at_5pct": 0.0495,
+    "det_tpr_unseen_at_1pct_fpr": 0.4615,
+    "det_real_fpr_test_at_1pct": 0.0135,
+    "pred_as_real_rate": 0.2625,
+    "closed_confident_misattr_rate": 0.4825,
+    "closed_misattr_rate": 0.7375,
+    "known_macro_f1": 0.9117153860044914,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.6062760833333333,
+     "unknown_accept_rate": 0.9175,
+     "known_accept_rate": 0.9511666666666667,
+     "accepted_misattr_rate": 0.6895,
+     "known_macro_f1_accepted": 0.9332550557126419
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.605433375,
+     "unknown_accept_rate": 0.918,
+     "known_accept_rate": 0.9508333333333333,
+     "accepted_misattr_rate": 0.691,
+     "known_macro_f1_accepted": 0.9334151372148872
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.5291920416666667,
+     "unknown_accept_rate": 0.95,
+     "known_accept_rate": 0.9481666666666667,
+     "accepted_misattr_rate": 0.7035,
+     "known_macro_f1_accepted": 0.9298809888009649
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.6012058333333334,
+     "unknown_accept_rate": 0.9255,
+     "known_accept_rate": 0.951,
+     "accepted_misattr_rate": 0.69,
+     "known_macro_f1_accepted": 0.9136296047665482
+    },
+    "seconds": 1.901885986328125
+   },
+   "3": {
+    "T": 1.1517857313156128,
+    "det_auroc_unseen_vs_real": 0.9114446249999999,
+    "det_tpr_unseen_at_5pct_fpr": 0.647,
+    "det_real_fpr_test_at_5pct": 0.054,
+    "det_tpr_unseen_at_1pct_fpr": 0.434,
+    "det_real_fpr_test_at_1pct": 0.01,
+    "pred_as_real_rate": 0.2695,
+    "closed_confident_misattr_rate": 0.4545,
+    "closed_misattr_rate": 0.7305,
+    "known_macro_f1": 0.9120488140531857,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.601885,
+     "unknown_accept_rate": 0.9245,
+     "known_accept_rate": 0.9535,
+     "accepted_misattr_rate": 0.694,
+     "known_macro_f1_accepted": 0.9319731729535818
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.6006427083333334,
+     "unknown_accept_rate": 0.9295,
+     "known_accept_rate": 0.9566666666666667,
+     "accepted_misattr_rate": 0.6955,
+     "known_macro_f1_accepted": 0.9304699358196769
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.5147615,
+     "unknown_accept_rate": 0.949,
+     "known_accept_rate": 0.9518333333333333,
+     "accepted_misattr_rate": 0.6985,
+     "known_macro_f1_accepted": 0.9273800086882833
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.6097665833333333,
+     "unknown_accept_rate": 0.926,
+     "known_accept_rate": 0.9478333333333333,
+     "accepted_misattr_rate": 0.685,
+     "known_macro_f1_accepted": 0.9132096165752995
+    },
+    "seconds": 2.31412410736084
+   },
+   "4": {
+    "T": 1.0804015398025513,
+    "det_auroc_unseen_vs_real": 0.9157873750000001,
+    "det_tpr_unseen_at_5pct_fpr": 0.6475,
+    "det_real_fpr_test_at_5pct": 0.042,
+    "det_tpr_unseen_at_1pct_fpr": 0.449,
+    "det_real_fpr_test_at_1pct": 0.007,
+    "pred_as_real_rate": 0.25,
+    "closed_confident_misattr_rate": 0.4935,
+    "closed_misattr_rate": 0.75,
+    "known_macro_f1": 0.9171940149751606,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.5967856666666667,
+     "unknown_accept_rate": 0.9145,
+     "known_accept_rate": 0.9498333333333333,
+     "accepted_misattr_rate": 0.703,
+     "known_macro_f1_accepted": 0.9388677621276896
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.5960749999999999,
+     "unknown_accept_rate": 0.9145,
+     "known_accept_rate": 0.9503333333333334,
+     "accepted_misattr_rate": 0.702,
+     "known_macro_f1_accepted": 0.938904689982922
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.5111806666666667,
+     "unknown_accept_rate": 0.9455,
+     "known_accept_rate": 0.9488333333333333,
+     "accepted_misattr_rate": 0.712,
+     "known_macro_f1_accepted": 0.9353641025764592
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.6103065416666666,
+     "unknown_accept_rate": 0.924,
+     "known_accept_rate": 0.9491666666666667,
+     "accepted_misattr_rate": 0.6985,
+     "known_macro_f1_accepted": 0.9182974313595763
+    },
+    "seconds": 1.9157886505126953
+   }
+  }
+ },
+ "clip_last": {
+  "1": {
+   "0": {
+    "T": 0.9396717548370361,
+    "det_auroc_unseen_vs_real": 0.867450125,
+    "det_tpr_unseen_at_5pct_fpr": 0.499,
+    "det_real_fpr_test_at_5pct": 0.055,
+    "det_tpr_unseen_at_1pct_fpr": 0.2405,
+    "det_real_fpr_test_at_1pct": 0.0085,
+    "pred_as_real_rate": 0.353,
+    "closed_confident_misattr_rate": 0.239,
+    "closed_misattr_rate": 0.647,
+    "known_macro_f1": 0.8103144004982531,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.5733512916666667,
+     "unknown_accept_rate": 0.931,
+     "known_accept_rate": 0.9525,
+     "accepted_misattr_rate": 0.6065,
+     "known_macro_f1_accepted": 0.8277959092621358
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.5717511666666666,
+     "unknown_accept_rate": 0.9315,
+     "known_accept_rate": 0.9525,
+     "accepted_misattr_rate": 0.6065,
+     "known_macro_f1_accepted": 0.8278060837189107
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.6581835416666668,
+     "unknown_accept_rate": 0.93,
+     "known_accept_rate": 0.954,
+     "accepted_misattr_rate": 0.603,
+     "known_macro_f1_accepted": 0.826297728133761
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.5876822083333334,
+     "unknown_accept_rate": 0.9585,
+     "known_accept_rate": 0.9561666666666667,
+     "accepted_misattr_rate": 0.6245,
+     "known_macro_f1_accepted": 0.8120196271395638
+    },
+    "seconds": 2.4499571323394775
+   },
+   "1": {
+    "T": 0.9492500424385071,
+    "det_auroc_unseen_vs_real": 0.853064625,
+    "det_tpr_unseen_at_5pct_fpr": 0.475,
+    "det_real_fpr_test_at_5pct": 0.0625,
+    "det_tpr_unseen_at_1pct_fpr": 0.254,
+    "det_real_fpr_test_at_1pct": 0.0155,
+    "pred_as_real_rate": 0.366,
+    "closed_confident_misattr_rate": 0.22,
+    "closed_misattr_rate": 0.634,
+    "known_macro_f1": 0.8092503971027624,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.5726948333333334,
+     "unknown_accept_rate": 0.9235,
+     "known_accept_rate": 0.9526666666666667,
+     "accepted_misattr_rate": 0.585,
+     "known_macro_f1_accepted": 0.8265981861226087
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.5716333333333333,
+     "unknown_accept_rate": 0.925,
+     "known_accept_rate": 0.9536666666666667,
+     "accepted_misattr_rate": 0.586,
+     "known_macro_f1_accepted": 0.8264380678629427
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.6457740000000001,
+     "unknown_accept_rate": 0.923,
+     "known_accept_rate": 0.9498333333333333,
+     "accepted_misattr_rate": 0.5865,
+     "known_macro_f1_accepted": 0.8272757604485989
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.5945751666666667,
+     "unknown_accept_rate": 0.9565,
+     "known_accept_rate": 0.9501666666666667,
+     "accepted_misattr_rate": 0.606,
+     "known_macro_f1_accepted": 0.8091599938833784
+    },
+    "seconds": 2.2020535469055176
+   },
+   "2": {
+    "T": 0.9321098923683167,
+    "det_auroc_unseen_vs_real": 0.8627215,
+    "det_tpr_unseen_at_5pct_fpr": 0.5005,
+    "det_real_fpr_test_at_5pct": 0.055,
+    "det_tpr_unseen_at_1pct_fpr": 0.248,
+    "det_real_fpr_test_at_1pct": 0.013,
+    "pred_as_real_rate": 0.352,
+    "closed_confident_misattr_rate": 0.2385,
+    "closed_misattr_rate": 0.648,
+    "known_macro_f1": 0.8077894191684809,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.5698429166666666,
+     "unknown_accept_rate": 0.9215,
+     "known_accept_rate": 0.953,
+     "accepted_misattr_rate": 0.5955,
+     "known_macro_f1_accepted": 0.8247237134963504
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.5679980833333333,
+     "unknown_accept_rate": 0.921,
+     "known_accept_rate": 0.953,
+     "accepted_misattr_rate": 0.595,
+     "known_macro_f1_accepted": 0.8251382820392958
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.6583783333333333,
+     "unknown_accept_rate": 0.919,
+     "known_accept_rate": 0.9536666666666667,
+     "accepted_misattr_rate": 0.5965,
+     "known_macro_f1_accepted": 0.8233220781859295
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.5915102916666667,
+     "unknown_accept_rate": 0.962,
+     "known_accept_rate": 0.9495,
+     "accepted_misattr_rate": 0.624,
+     "known_macro_f1_accepted": 0.8089674400157326
+    },
+    "seconds": 2.1952672004699707
+   },
+   "3": {
+    "T": 0.9516616463661194,
+    "det_auroc_unseen_vs_real": 0.8560891250000002,
+    "det_tpr_unseen_at_5pct_fpr": 0.4725,
+    "det_real_fpr_test_at_5pct": 0.05,
+    "det_tpr_unseen_at_1pct_fpr": 0.253,
+    "det_real_fpr_test_at_1pct": 0.0125,
+    "pred_as_real_rate": 0.3755,
+    "closed_confident_misattr_rate": 0.2265,
+    "closed_misattr_rate": 0.6245,
+    "known_macro_f1": 0.8070712322518431,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.5534081666666666,
+     "unknown_accept_rate": 0.935,
+     "known_accept_rate": 0.9438333333333333,
+     "accepted_misattr_rate": 0.5895,
+     "known_macro_f1_accepted": 0.8271896655868473
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.5524333749999999,
+     "unknown_accept_rate": 0.9375,
+     "known_accept_rate": 0.9435,
+     "accepted_misattr_rate": 0.591,
+     "known_macro_f1_accepted": 0.8274777971364257
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.6289255833333334,
+     "unknown_accept_rate": 0.9385,
+     "known_accept_rate": 0.9475,
+     "accepted_misattr_rate": 0.589,
+     "known_macro_f1_accepted": 0.8253870169435992
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.58929025,
+     "unknown_accept_rate": 0.954,
+     "known_accept_rate": 0.9538333333333333,
+     "accepted_misattr_rate": 0.599,
+     "known_macro_f1_accepted": 0.8088988019462949
+    },
+    "seconds": 2.146385431289673
+   },
+   "4": {
+    "T": 0.9667320251464844,
+    "det_auroc_unseen_vs_real": 0.87195625,
+    "det_tpr_unseen_at_5pct_fpr": 0.4925,
+    "det_real_fpr_test_at_5pct": 0.051,
+    "det_tpr_unseen_at_1pct_fpr": 0.219,
+    "det_real_fpr_test_at_1pct": 0.008,
+    "pred_as_real_rate": 0.3335,
+    "closed_confident_misattr_rate": 0.228,
+    "closed_misattr_rate": 0.6665,
+    "known_macro_f1": 0.8129927467772015,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.5702728750000001,
+     "unknown_accept_rate": 0.9205,
+     "known_accept_rate": 0.9491666666666667,
+     "accepted_misattr_rate": 0.615,
+     "known_macro_f1_accepted": 0.8328923529641821
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.569580375,
+     "unknown_accept_rate": 0.921,
+     "known_accept_rate": 0.949,
+     "accepted_misattr_rate": 0.6145,
+     "known_macro_f1_accepted": 0.8330257794740065
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.6433934583333333,
+     "unknown_accept_rate": 0.9285,
+     "known_accept_rate": 0.9546666666666667,
+     "accepted_misattr_rate": 0.619,
+     "known_macro_f1_accepted": 0.8282427104293015
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.599842875,
+     "unknown_accept_rate": 0.953,
+     "known_accept_rate": 0.949,
+     "accepted_misattr_rate": 0.635,
+     "known_macro_f1_accepted": 0.8155820017998789
+    },
+    "seconds": 2.370748996734619
+   }
+  },
+  "2": {
+   "0": {
+    "T": 0.8263956308364868,
+    "det_auroc_unseen_vs_real": 0.9641210000000001,
+    "det_tpr_unseen_at_5pct_fpr": 0.83,
+    "det_real_fpr_test_at_5pct": 0.055,
+    "det_tpr_unseen_at_1pct_fpr": 0.671,
+    "det_real_fpr_test_at_1pct": 0.0095,
+    "pred_as_real_rate": 0.0995,
+    "closed_confident_misattr_rate": 0.6205,
+    "closed_misattr_rate": 0.9005,
+    "known_macro_f1": 0.916386240009374,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.5790520833333334,
+     "unknown_accept_rate": 0.9025,
+     "known_accept_rate": 0.9515,
+     "accepted_misattr_rate": 0.8265,
+     "known_macro_f1_accepted": 0.938392660406859
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.57801625,
+     "unknown_accept_rate": 0.9075,
+     "known_accept_rate": 0.952,
+     "accepted_misattr_rate": 0.83,
+     "known_macro_f1_accepted": 0.9378752517415844
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.6016854583333333,
+     "unknown_accept_rate": 0.86,
+     "known_accept_rate": 0.9503333333333334,
+     "accepted_misattr_rate": 0.796,
+     "known_macro_f1_accepted": 0.9308624297523965
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.48938695833333334,
+     "unknown_accept_rate": 0.9625,
+     "known_accept_rate": 0.9555,
+     "accepted_misattr_rate": 0.867,
+     "known_macro_f1_accepted": 0.9183811616413582
+    },
+    "seconds": 2.486713171005249
+   },
+   "1": {
+    "T": 0.8128378391265869,
+    "det_auroc_unseen_vs_real": 0.963462,
+    "det_tpr_unseen_at_5pct_fpr": 0.8385,
+    "det_real_fpr_test_at_5pct": 0.056,
+    "det_tpr_unseen_at_1pct_fpr": 0.6695,
+    "det_real_fpr_test_at_1pct": 0.013,
+    "pred_as_real_rate": 0.0965,
+    "closed_confident_misattr_rate": 0.6305,
+    "closed_misattr_rate": 0.9035,
+    "known_macro_f1": 0.9183779299924749,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.56526675,
+     "unknown_accept_rate": 0.9125,
+     "known_accept_rate": 0.9503333333333334,
+     "accepted_misattr_rate": 0.837,
+     "known_macro_f1_accepted": 0.9388626409358375
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.5638397916666666,
+     "unknown_accept_rate": 0.9165,
+     "known_accept_rate": 0.9498333333333333,
+     "accepted_misattr_rate": 0.84,
+     "known_macro_f1_accepted": 0.9384500700829451
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.5890534583333333,
+     "unknown_accept_rate": 0.865,
+     "known_accept_rate": 0.9573333333333334,
+     "accepted_misattr_rate": 0.801,
+     "known_macro_f1_accepted": 0.9320370004780113
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.4748129166666667,
+     "unknown_accept_rate": 0.9575,
+     "known_accept_rate": 0.9516666666666667,
+     "accepted_misattr_rate": 0.867,
+     "known_macro_f1_accepted": 0.9187265144143777
+    },
+    "seconds": 2.4754762649536133
+   },
+   "2": {
+    "T": 0.8088610768318176,
+    "det_auroc_unseen_vs_real": 0.96677725,
+    "det_tpr_unseen_at_5pct_fpr": 0.8575,
+    "det_real_fpr_test_at_5pct": 0.0545,
+    "det_tpr_unseen_at_1pct_fpr": 0.6745,
+    "det_real_fpr_test_at_1pct": 0.008,
+    "pred_as_real_rate": 0.0955,
+    "closed_confident_misattr_rate": 0.63,
+    "closed_misattr_rate": 0.9045,
+    "known_macro_f1": 0.9224426274836474,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.5598599583333334,
+     "unknown_accept_rate": 0.9145,
+     "known_accept_rate": 0.9503333333333334,
+     "accepted_misattr_rate": 0.845,
+     "known_macro_f1_accepted": 0.9419666745484552
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.558632875,
+     "unknown_accept_rate": 0.9225,
+     "known_accept_rate": 0.9503333333333334,
+     "accepted_misattr_rate": 0.85,
+     "known_macro_f1_accepted": 0.9414285199091995
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.5805569583333333,
+     "unknown_accept_rate": 0.8625,
+     "known_accept_rate": 0.9455,
+     "accepted_misattr_rate": 0.7995,
+     "known_macro_f1_accepted": 0.935909835445857
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.48209841666666664,
+     "unknown_accept_rate": 0.958,
+     "known_accept_rate": 0.9555,
+     "accepted_misattr_rate": 0.8685,
+     "known_macro_f1_accepted": 0.9232555795991223
+    },
+    "seconds": 2.168595314025879
+   },
+   "3": {
+    "T": 0.8539074063301086,
+    "det_auroc_unseen_vs_real": 0.96612975,
+    "det_tpr_unseen_at_5pct_fpr": 0.822,
+    "det_real_fpr_test_at_5pct": 0.048,
+    "det_tpr_unseen_at_1pct_fpr": 0.6535,
+    "det_real_fpr_test_at_1pct": 0.0115,
+    "pred_as_real_rate": 0.0965,
+    "closed_confident_misattr_rate": 0.592,
+    "closed_misattr_rate": 0.9035,
+    "known_macro_f1": 0.916171693859329,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.578819625,
+     "unknown_accept_rate": 0.8925,
+     "known_accept_rate": 0.9468333333333333,
+     "accepted_misattr_rate": 0.8255,
+     "known_macro_f1_accepted": 0.9359521809792865
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.5778190416666666,
+     "unknown_accept_rate": 0.895,
+     "known_accept_rate": 0.9468333333333333,
+     "accepted_misattr_rate": 0.8285,
+     "known_macro_f1_accepted": 0.935930086878963
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.6005299166666667,
+     "unknown_accept_rate": 0.862,
+     "known_accept_rate": 0.9528333333333333,
+     "accepted_misattr_rate": 0.797,
+     "known_macro_f1_accepted": 0.9309204398146749
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.48613400000000007,
+     "unknown_accept_rate": 0.965,
+     "known_accept_rate": 0.9506666666666667,
+     "accepted_misattr_rate": 0.873,
+     "known_macro_f1_accepted": 0.9181231146145968
+    },
+    "seconds": 2.231948137283325
+   },
+   "4": {
+    "T": 0.8617890477180481,
+    "det_auroc_unseen_vs_real": 0.9635904999999999,
+    "det_tpr_unseen_at_5pct_fpr": 0.816,
+    "det_real_fpr_test_at_5pct": 0.0475,
+    "det_tpr_unseen_at_1pct_fpr": 0.633,
+    "det_real_fpr_test_at_1pct": 0.009,
+    "pred_as_real_rate": 0.108,
+    "closed_confident_misattr_rate": 0.5905,
+    "closed_misattr_rate": 0.892,
+    "known_macro_f1": 0.9254989395384773,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.5888031666666667,
+     "unknown_accept_rate": 0.885,
+     "known_accept_rate": 0.9531666666666667,
+     "accepted_misattr_rate": 0.8125,
+     "known_macro_f1_accepted": 0.9449909663779038
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.5880019166666667,
+     "unknown_accept_rate": 0.8875,
+     "known_accept_rate": 0.9523333333333334,
+     "accepted_misattr_rate": 0.815,
+     "known_macro_f1_accepted": 0.9454637143184801
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.6072385833333334,
+     "unknown_accept_rate": 0.8365,
+     "known_accept_rate": 0.9486666666666667,
+     "accepted_misattr_rate": 0.7655,
+     "known_macro_f1_accepted": 0.9407112815076012
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.49124329166666664,
+     "unknown_accept_rate": 0.9595,
+     "known_accept_rate": 0.954,
+     "accepted_misattr_rate": 0.8555,
+     "known_macro_f1_accepted": 0.9271271990513847
+    },
+    "seconds": 2.3901777267456055
+   }
+  },
+  "3": {
+   "0": {
+    "T": 0.8370599150657654,
+    "det_auroc_unseen_vs_real": 0.92904775,
+    "det_tpr_unseen_at_5pct_fpr": 0.6885,
+    "det_real_fpr_test_at_5pct": 0.058,
+    "det_tpr_unseen_at_1pct_fpr": 0.5135,
+    "det_real_fpr_test_at_1pct": 0.0135,
+    "pred_as_real_rate": 0.2385,
+    "closed_confident_misattr_rate": 0.518,
+    "closed_misattr_rate": 0.7615,
+    "known_macro_f1": 0.9195182473103491,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.6093075833333333,
+     "unknown_accept_rate": 0.9125,
+     "known_accept_rate": 0.9515,
+     "accepted_misattr_rate": 0.7085,
+     "known_macro_f1_accepted": 0.9389890252519987
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.6110153333333335,
+     "unknown_accept_rate": 0.9105,
+     "known_accept_rate": 0.95,
+     "accepted_misattr_rate": 0.7075,
+     "known_macro_f1_accepted": 0.9392341580741913
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.5369752083333333,
+     "unknown_accept_rate": 0.947,
+     "known_accept_rate": 0.9493333333333334,
+     "accepted_misattr_rate": 0.726,
+     "known_macro_f1_accepted": 0.9366544381463638
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.5374575416666666,
+     "unknown_accept_rate": 0.9315,
+     "known_accept_rate": 0.9498333333333333,
+     "accepted_misattr_rate": 0.7135,
+     "known_macro_f1_accepted": 0.9178976301876319
+    },
+    "seconds": 2.4178242683410645
+   },
+   "1": {
+    "T": 0.820210337638855,
+    "det_auroc_unseen_vs_real": 0.92336875,
+    "det_tpr_unseen_at_5pct_fpr": 0.703,
+    "det_real_fpr_test_at_5pct": 0.06,
+    "det_tpr_unseen_at_1pct_fpr": 0.5185,
+    "det_real_fpr_test_at_1pct": 0.015,
+    "pred_as_real_rate": 0.2515,
+    "closed_confident_misattr_rate": 0.529,
+    "closed_misattr_rate": 0.7485,
+    "known_macro_f1": 0.919404306179796,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.6069562083333333,
+     "unknown_accept_rate": 0.9135,
+     "known_accept_rate": 0.9518333333333333,
+     "accepted_misattr_rate": 0.6985,
+     "known_macro_f1_accepted": 0.9386247250443368
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.6085999166666667,
+     "unknown_accept_rate": 0.9105,
+     "known_accept_rate": 0.9508333333333333,
+     "accepted_misattr_rate": 0.696,
+     "known_macro_f1_accepted": 0.9390783832805453
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.5439945,
+     "unknown_accept_rate": 0.953,
+     "known_accept_rate": 0.961,
+     "accepted_misattr_rate": 0.719,
+     "known_macro_f1_accepted": 0.9327818419417125
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.546993125,
+     "unknown_accept_rate": 0.9335,
+     "known_accept_rate": 0.955,
+     "accepted_misattr_rate": 0.705,
+     "known_macro_f1_accepted": 0.9184146207104947
+    },
+    "seconds": 2.482174873352051
+   },
+   "2": {
+    "T": 0.8401850461959839,
+    "det_auroc_unseen_vs_real": 0.9222357499999999,
+    "det_tpr_unseen_at_5pct_fpr": 0.6915,
+    "det_real_fpr_test_at_5pct": 0.0535,
+    "det_tpr_unseen_at_1pct_fpr": 0.5305,
+    "det_real_fpr_test_at_1pct": 0.018,
+    "pred_as_real_rate": 0.2555,
+    "closed_confident_misattr_rate": 0.5145,
+    "closed_misattr_rate": 0.7445,
+    "known_macro_f1": 0.9230315334482233,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.6141310833333333,
+     "unknown_accept_rate": 0.9245,
+     "known_accept_rate": 0.9525,
+     "accepted_misattr_rate": 0.7025,
+     "known_macro_f1_accepted": 0.9420659262032873
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.6155499583333334,
+     "unknown_accept_rate": 0.921,
+     "known_accept_rate": 0.9533333333333334,
+     "accepted_misattr_rate": 0.702,
+     "known_macro_f1_accepted": 0.941927787486421
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.5523796666666667,
+     "unknown_accept_rate": 0.957,
+     "known_accept_rate": 0.9471666666666667,
+     "accepted_misattr_rate": 0.714,
+     "known_macro_f1_accepted": 0.9418175882834116
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.5405344583333334,
+     "unknown_accept_rate": 0.938,
+     "known_accept_rate": 0.9501666666666667,
+     "accepted_misattr_rate": 0.7055,
+     "known_macro_f1_accepted": 0.9226049469576503
+    },
+    "seconds": 2.079444169998169
+   },
+   "3": {
+    "T": 0.8979665637016296,
+    "det_auroc_unseen_vs_real": 0.9220805000000001,
+    "det_tpr_unseen_at_5pct_fpr": 0.685,
+    "det_real_fpr_test_at_5pct": 0.05,
+    "det_tpr_unseen_at_1pct_fpr": 0.491,
+    "det_real_fpr_test_at_1pct": 0.0125,
+    "pred_as_real_rate": 0.259,
+    "closed_confident_misattr_rate": 0.4975,
+    "closed_misattr_rate": 0.741,
+    "known_macro_f1": 0.9222277633314456,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.6083902916666666,
+     "unknown_accept_rate": 0.924,
+     "known_accept_rate": 0.9541666666666667,
+     "accepted_misattr_rate": 0.7025,
+     "known_macro_f1_accepted": 0.9402631815612869
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.6092758333333333,
+     "unknown_accept_rate": 0.923,
+     "known_accept_rate": 0.9561666666666667,
+     "accepted_misattr_rate": 0.7015,
+     "known_macro_f1_accepted": 0.93986359473216
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.5420012916666668,
+     "unknown_accept_rate": 0.9545,
+     "known_accept_rate": 0.9595,
+     "accepted_misattr_rate": 0.7135,
+     "known_macro_f1_accepted": 0.936967992343563
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.5404919583333334,
+     "unknown_accept_rate": 0.935,
+     "known_accept_rate": 0.9516666666666667,
+     "accepted_misattr_rate": 0.7015,
+     "known_macro_f1_accepted": 0.9223085769574203
+    },
+    "seconds": 2.4690709114074707
+   },
+   "4": {
+    "T": 0.83162522315979,
+    "det_auroc_unseen_vs_real": 0.926148375,
+    "det_tpr_unseen_at_5pct_fpr": 0.6935,
+    "det_real_fpr_test_at_5pct": 0.0465,
+    "det_tpr_unseen_at_1pct_fpr": 0.484,
+    "det_real_fpr_test_at_1pct": 0.0095,
+    "pred_as_real_rate": 0.2465,
+    "closed_confident_misattr_rate": 0.5255,
+    "closed_misattr_rate": 0.7535,
+    "known_macro_f1": 0.924208651697057,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.6098716249999999,
+     "unknown_accept_rate": 0.9,
+     "known_accept_rate": 0.95,
+     "accepted_misattr_rate": 0.699,
+     "known_macro_f1_accepted": 0.9443019735980052
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.6113587500000001,
+     "unknown_accept_rate": 0.9005,
+     "known_accept_rate": 0.9516666666666667,
+     "accepted_misattr_rate": 0.7,
+     "known_macro_f1_accepted": 0.9442097080434645
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.5448774583333333,
+     "unknown_accept_rate": 0.944,
+     "known_accept_rate": 0.951,
+     "accepted_misattr_rate": 0.715,
+     "known_macro_f1_accepted": 0.9417847528922024
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.5417627083333334,
+     "unknown_accept_rate": 0.9395,
+     "known_accept_rate": 0.9508333333333333,
+     "accepted_misattr_rate": 0.713,
+     "known_macro_f1_accepted": 0.9240491445457718
+    },
+    "seconds": 1.9397804737091064
+   }
+  }
+ },
+ "clip_multi": {
+  "1": {
+   "0": {
+    "T": 0.9966272115707397,
+    "det_auroc_unseen_vs_real": 0.9654677500000001,
+    "det_tpr_unseen_at_5pct_fpr": 0.831,
+    "det_real_fpr_test_at_5pct": 0.0485,
+    "det_tpr_unseen_at_1pct_fpr": 0.6825,
+    "det_real_fpr_test_at_1pct": 0.015,
+    "pred_as_real_rate": 0.177,
+    "closed_confident_misattr_rate": 0.573,
+    "closed_misattr_rate": 0.823,
+    "known_macro_f1": 0.9297730752731841,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.6382379583333333,
+     "unknown_accept_rate": 0.911,
+     "known_accept_rate": 0.9536666666666667,
+     "accepted_misattr_rate": 0.7685,
+     "known_macro_f1_accepted": 0.9488622057244936
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.6382004166666666,
+     "unknown_accept_rate": 0.9105,
+     "known_accept_rate": 0.9535,
+     "accepted_misattr_rate": 0.768,
+     "known_macro_f1_accepted": 0.9488492062362465
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.71018275,
+     "unknown_accept_rate": 0.871,
+     "known_accept_rate": 0.9521666666666667,
+     "accepted_misattr_rate": 0.733,
+     "known_macro_f1_accepted": 0.9446183943817191
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.6434625833333334,
+     "unknown_accept_rate": 0.9555,
+     "known_accept_rate": 0.9631666666666666,
+     "accepted_misattr_rate": 0.7845,
+     "known_macro_f1_accepted": 0.9308103657598057
+    },
+    "seconds": 15.54068398475647
+   },
+   "1": {
+    "T": 1.0655680894851685,
+    "det_auroc_unseen_vs_real": 0.9613101249999999,
+    "det_tpr_unseen_at_5pct_fpr": 0.8105,
+    "det_real_fpr_test_at_5pct": 0.05,
+    "det_tpr_unseen_at_1pct_fpr": 0.6095,
+    "det_real_fpr_test_at_1pct": 0.0095,
+    "pred_as_real_rate": 0.188,
+    "closed_confident_misattr_rate": 0.5645,
+    "closed_misattr_rate": 0.812,
+    "known_macro_f1": 0.9222651321055905,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.6350432083333333,
+     "unknown_accept_rate": 0.9095,
+     "known_accept_rate": 0.9428333333333333,
+     "accepted_misattr_rate": 0.758,
+     "known_macro_f1_accepted": 0.9491551635564597
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.6357541250000001,
+     "unknown_accept_rate": 0.909,
+     "known_accept_rate": 0.9426666666666667,
+     "accepted_misattr_rate": 0.758,
+     "known_macro_f1_accepted": 0.949156329263864
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.7094864166666667,
+     "unknown_accept_rate": 0.89,
+     "known_accept_rate": 0.9508333333333333,
+     "accepted_misattr_rate": 0.737,
+     "known_macro_f1_accepted": 0.939018325265296
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.6431360416666667,
+     "unknown_accept_rate": 0.954,
+     "known_accept_rate": 0.957,
+     "accepted_misattr_rate": 0.777,
+     "known_macro_f1_accepted": 0.9222563922967245
+    },
+    "seconds": 14.888935089111328
+   },
+   "2": {
+    "T": 0.9813734292984009,
+    "det_auroc_unseen_vs_real": 0.9701187500000001,
+    "det_tpr_unseen_at_5pct_fpr": 0.8495,
+    "det_real_fpr_test_at_5pct": 0.048,
+    "det_tpr_unseen_at_1pct_fpr": 0.6935,
+    "det_real_fpr_test_at_1pct": 0.0105,
+    "pred_as_real_rate": 0.1575,
+    "closed_confident_misattr_rate": 0.6095,
+    "closed_misattr_rate": 0.8425,
+    "known_macro_f1": 0.928995514626125,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.6239700416666667,
+     "unknown_accept_rate": 0.892,
+     "known_accept_rate": 0.9435,
+     "accepted_misattr_rate": 0.776,
+     "known_macro_f1_accepted": 0.9519612500625573
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.6237227500000001,
+     "unknown_accept_rate": 0.8935,
+     "known_accept_rate": 0.9438333333333333,
+     "accepted_misattr_rate": 0.7765,
+     "known_macro_f1_accepted": 0.951798727035109
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.7083227916666668,
+     "unknown_accept_rate": 0.865,
+     "known_accept_rate": 0.9513333333333334,
+     "accepted_misattr_rate": 0.743,
+     "known_macro_f1_accepted": 0.9422134133115972
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.6452949583333334,
+     "unknown_accept_rate": 0.9425,
+     "known_accept_rate": 0.9505,
+     "accepted_misattr_rate": 0.795,
+     "known_macro_f1_accepted": 0.9295278462564057
+    },
+    "seconds": 15.493163585662842
+   },
+   "3": {
+    "T": 1.0094928741455078,
+    "det_auroc_unseen_vs_real": 0.959728625,
+    "det_tpr_unseen_at_5pct_fpr": 0.8095,
+    "det_real_fpr_test_at_5pct": 0.0505,
+    "det_tpr_unseen_at_1pct_fpr": 0.6485,
+    "det_real_fpr_test_at_1pct": 0.0125,
+    "pred_as_real_rate": 0.1935,
+    "closed_confident_misattr_rate": 0.561,
+    "closed_misattr_rate": 0.8065,
+    "known_macro_f1": 0.9303640540404917,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.6337310416666667,
+     "unknown_accept_rate": 0.9115,
+     "known_accept_rate": 0.9525,
+     "accepted_misattr_rate": 0.75,
+     "known_macro_f1_accepted": 0.949467379971491
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.6338399583333334,
+     "unknown_accept_rate": 0.9115,
+     "known_accept_rate": 0.9525,
+     "accepted_misattr_rate": 0.75,
+     "known_macro_f1_accepted": 0.949467379971491
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.7098570000000001,
+     "unknown_accept_rate": 0.8765,
+     "known_accept_rate": 0.9508333333333333,
+     "accepted_misattr_rate": 0.721,
+     "known_macro_f1_accepted": 0.9437691938744216
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.6337402916666668,
+     "unknown_accept_rate": 0.9515,
+     "known_accept_rate": 0.9486666666666667,
+     "accepted_misattr_rate": 0.7695,
+     "known_macro_f1_accepted": 0.931502299709312
+    },
+    "seconds": 13.737820386886597
+   },
+   "4": {
+    "T": 1.0098371505737305,
+    "det_auroc_unseen_vs_real": 0.968015625,
+    "det_tpr_unseen_at_5pct_fpr": 0.842,
+    "det_real_fpr_test_at_5pct": 0.054,
+    "det_tpr_unseen_at_1pct_fpr": 0.6335,
+    "det_real_fpr_test_at_1pct": 0.006,
+    "pred_as_real_rate": 0.176,
+    "closed_confident_misattr_rate": 0.598,
+    "closed_misattr_rate": 0.824,
+    "known_macro_f1": 0.9333036587386125,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.6256382083333334,
+     "unknown_accept_rate": 0.9035,
+     "known_accept_rate": 0.9508333333333333,
+     "accepted_misattr_rate": 0.768,
+     "known_macro_f1_accepted": 0.9544093765362772
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.6257607083333333,
+     "unknown_accept_rate": 0.9035,
+     "known_accept_rate": 0.9513333333333334,
+     "accepted_misattr_rate": 0.7685,
+     "known_macro_f1_accepted": 0.9544365331415529
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.7019916666666667,
+     "unknown_accept_rate": 0.8865,
+     "known_accept_rate": 0.9531666666666667,
+     "accepted_misattr_rate": 0.7455,
+     "known_macro_f1_accepted": 0.9472123432250298
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.6437902083333333,
+     "unknown_accept_rate": 0.949,
+     "known_accept_rate": 0.9488333333333333,
+     "accepted_misattr_rate": 0.785,
+     "known_macro_f1_accepted": 0.935908368339993
+    },
+    "seconds": 13.768802881240845
+   }
+  },
+  "2": {
+   "0": {
+    "T": 0.8821485638618469,
+    "det_auroc_unseen_vs_real": 0.990362125,
+    "det_tpr_unseen_at_5pct_fpr": 0.9535,
+    "det_real_fpr_test_at_5pct": 0.057,
+    "det_tpr_unseen_at_1pct_fpr": 0.872,
+    "det_real_fpr_test_at_1pct": 0.0135,
+    "pred_as_real_rate": 0.062,
+    "closed_confident_misattr_rate": 0.7275,
+    "closed_misattr_rate": 0.938,
+    "known_macro_f1": 0.9703072203725974,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.6321734166666667,
+     "unknown_accept_rate": 0.837,
+     "known_accept_rate": 0.9536666666666667,
+     "accepted_misattr_rate": 0.81,
+     "known_macro_f1_accepted": 0.9851141046013144
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.631657,
+     "unknown_accept_rate": 0.838,
+     "known_accept_rate": 0.9528333333333333,
+     "accepted_misattr_rate": 0.8105,
+     "known_macro_f1_accepted": 0.9854535786096026
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.65039,
+     "unknown_accept_rate": 0.734,
+     "known_accept_rate": 0.9543333333333334,
+     "accepted_misattr_rate": 0.719,
+     "known_macro_f1_accepted": 0.9791640432669405
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.4860180416666666,
+     "unknown_accept_rate": 0.9755,
+     "known_accept_rate": 0.9595,
+     "accepted_misattr_rate": 0.9155,
+     "known_macro_f1_accepted": 0.971470849551649
+    },
+    "seconds": 10.697265625
+   },
+   "1": {
+    "T": 1.0187169313430786,
+    "det_auroc_unseen_vs_real": 0.989088,
+    "det_tpr_unseen_at_5pct_fpr": 0.939,
+    "det_real_fpr_test_at_5pct": 0.0475,
+    "det_tpr_unseen_at_1pct_fpr": 0.81,
+    "det_real_fpr_test_at_1pct": 0.0085,
+    "pred_as_real_rate": 0.066,
+    "closed_confident_misattr_rate": 0.7105,
+    "closed_misattr_rate": 0.934,
+    "known_macro_f1": 0.9681717853661622,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.61107475,
+     "unknown_accept_rate": 0.835,
+     "known_accept_rate": 0.9471666666666667,
+     "accepted_misattr_rate": 0.8095,
+     "known_macro_f1_accepted": 0.9846364057799244
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.611148375,
+     "unknown_accept_rate": 0.834,
+     "known_accept_rate": 0.9473333333333334,
+     "accepted_misattr_rate": 0.8085,
+     "known_macro_f1_accepted": 0.9846404695968319
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.6239090416666667,
+     "unknown_accept_rate": 0.74,
+     "known_accept_rate": 0.947,
+     "accepted_misattr_rate": 0.7225,
+     "known_macro_f1_accepted": 0.977033681899551
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.4867326666666667,
+     "unknown_accept_rate": 0.966,
+     "known_accept_rate": 0.9518333333333333,
+     "accepted_misattr_rate": 0.903,
+     "known_macro_f1_accepted": 0.968508915445906
+    },
+    "seconds": 14.16816759109497
+   },
+   "2": {
+    "T": 0.9032583832740784,
+    "det_auroc_unseen_vs_real": 0.9901454999999999,
+    "det_tpr_unseen_at_5pct_fpr": 0.9545,
+    "det_real_fpr_test_at_5pct": 0.056,
+    "det_tpr_unseen_at_1pct_fpr": 0.8615,
+    "det_real_fpr_test_at_1pct": 0.0135,
+    "pred_as_real_rate": 0.056,
+    "closed_confident_misattr_rate": 0.7255,
+    "closed_misattr_rate": 0.944,
+    "known_macro_f1": 0.9703163127046567,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.618863,
+     "unknown_accept_rate": 0.832,
+     "known_accept_rate": 0.9505,
+     "accepted_misattr_rate": 0.806,
+     "known_macro_f1_accepted": 0.9868201689488719
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.6185933750000001,
+     "unknown_accept_rate": 0.8325,
+     "known_accept_rate": 0.9496666666666667,
+     "accepted_misattr_rate": 0.8065,
+     "known_macro_f1_accepted": 0.9873374929397936
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.6349079166666667,
+     "unknown_accept_rate": 0.748,
+     "known_accept_rate": 0.9513333333333334,
+     "accepted_misattr_rate": 0.729,
+     "known_macro_f1_accepted": 0.9780824286781886
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.48724675,
+     "unknown_accept_rate": 0.9645,
+     "known_accept_rate": 0.9488333333333333,
+     "accepted_misattr_rate": 0.9115,
+     "known_macro_f1_accepted": 0.971221069524708
+    },
+    "seconds": 13.643353700637817
+   },
+   "3": {
+    "T": 0.9693437218666077,
+    "det_auroc_unseen_vs_real": 0.99011825,
+    "det_tpr_unseen_at_5pct_fpr": 0.942,
+    "det_real_fpr_test_at_5pct": 0.0525,
+    "det_tpr_unseen_at_1pct_fpr": 0.867,
+    "det_real_fpr_test_at_1pct": 0.0115,
+    "pred_as_real_rate": 0.0635,
+    "closed_confident_misattr_rate": 0.7215,
+    "closed_misattr_rate": 0.9365,
+    "known_macro_f1": 0.966826538820956,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.614552875,
+     "unknown_accept_rate": 0.843,
+     "known_accept_rate": 0.9538333333333333,
+     "accepted_misattr_rate": 0.8175,
+     "known_macro_f1_accepted": 0.9865705530283254
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.6144527916666667,
+     "unknown_accept_rate": 0.8445,
+     "known_accept_rate": 0.9538333333333333,
+     "accepted_misattr_rate": 0.819,
+     "known_macro_f1_accepted": 0.9865705530283254
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.634980625,
+     "unknown_accept_rate": 0.7605,
+     "known_accept_rate": 0.9515,
+     "accepted_misattr_rate": 0.7385,
+     "known_macro_f1_accepted": 0.9761452111928687
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.48760725,
+     "unknown_accept_rate": 0.9625,
+     "known_accept_rate": 0.9478333333333333,
+     "accepted_misattr_rate": 0.903,
+     "known_macro_f1_accepted": 0.9677893394490722
+    },
+    "seconds": 13.177779912948608
+   },
+   "4": {
+    "T": 0.950128972530365,
+    "det_auroc_unseen_vs_real": 0.9908892499999999,
+    "det_tpr_unseen_at_5pct_fpr": 0.9475,
+    "det_real_fpr_test_at_5pct": 0.0445,
+    "det_tpr_unseen_at_1pct_fpr": 0.836,
+    "det_real_fpr_test_at_1pct": 0.008,
+    "pred_as_real_rate": 0.0625,
+    "closed_confident_misattr_rate": 0.7285,
+    "closed_misattr_rate": 0.9375,
+    "known_macro_f1": 0.972165701505916,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.628799125,
+     "unknown_accept_rate": 0.8405,
+     "known_accept_rate": 0.9543333333333334,
+     "accepted_misattr_rate": 0.812,
+     "known_macro_f1_accepted": 0.987252781162943
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.6285884999999999,
+     "unknown_accept_rate": 0.8405,
+     "known_accept_rate": 0.9541666666666667,
+     "accepted_misattr_rate": 0.812,
+     "known_macro_f1_accepted": 0.9872495672673248
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.6484569166666667,
+     "unknown_accept_rate": 0.734,
+     "known_accept_rate": 0.9466666666666667,
+     "accepted_misattr_rate": 0.7175,
+     "known_macro_f1_accepted": 0.9794663043377586
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.4880552916666666,
+     "unknown_accept_rate": 0.963,
+     "known_accept_rate": 0.9503333333333334,
+     "accepted_misattr_rate": 0.9035,
+     "known_macro_f1_accepted": 0.9727301641335022
+    },
+    "seconds": 15.239854574203491
+   }
+  },
+  "3": {
+   "0": {
+    "T": 0.8794308304786682,
+    "det_auroc_unseen_vs_real": 0.96971925,
+    "det_tpr_unseen_at_5pct_fpr": 0.8675,
+    "det_real_fpr_test_at_5pct": 0.058,
+    "det_tpr_unseen_at_1pct_fpr": 0.714,
+    "det_real_fpr_test_at_1pct": 0.0115,
+    "pred_as_real_rate": 0.2355,
+    "closed_confident_misattr_rate": 0.5995,
+    "closed_misattr_rate": 0.7645,
+    "known_macro_f1": 0.9761494241974731,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.686561875,
+     "unknown_accept_rate": 0.796,
+     "known_accept_rate": 0.944,
+     "accepted_misattr_rate": 0.645,
+     "known_macro_f1_accepted": 0.9893606173971756
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.6869370833333333,
+     "unknown_accept_rate": 0.794,
+     "known_accept_rate": 0.9436666666666667,
+     "accepted_misattr_rate": 0.6435,
+     "known_macro_f1_accepted": 0.9893553807517126
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.629862625,
+     "unknown_accept_rate": 0.885,
+     "known_accept_rate": 0.9436666666666667,
+     "accepted_misattr_rate": 0.694,
+     "known_macro_f1_accepted": 0.9847676547836263
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.5714964166666666,
+     "unknown_accept_rate": 0.9335,
+     "known_accept_rate": 0.9613333333333334,
+     "accepted_misattr_rate": 0.7205,
+     "known_macro_f1_accepted": 0.9765481664101855
+    },
+    "seconds": 13.86327338218689
+   },
+   "1": {
+    "T": 0.9518082737922668,
+    "det_auroc_unseen_vs_real": 0.962998375,
+    "det_tpr_unseen_at_5pct_fpr": 0.8385,
+    "det_real_fpr_test_at_5pct": 0.0585,
+    "det_tpr_unseen_at_1pct_fpr": 0.6715,
+    "det_real_fpr_test_at_1pct": 0.0095,
+    "pred_as_real_rate": 0.2505,
+    "closed_confident_misattr_rate": 0.581,
+    "closed_misattr_rate": 0.7495,
+    "known_macro_f1": 0.9708264058813522,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.6791490833333333,
+     "unknown_accept_rate": 0.814,
+     "known_accept_rate": 0.9518333333333333,
+     "accepted_misattr_rate": 0.6445,
+     "known_macro_f1_accepted": 0.9861456080695512
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.6792906666666667,
+     "unknown_accept_rate": 0.8115,
+     "known_accept_rate": 0.9516666666666667,
+     "accepted_misattr_rate": 0.642,
+     "known_macro_f1_accepted": 0.9861429652112107
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.6272169583333334,
+     "unknown_accept_rate": 0.8865,
+     "known_accept_rate": 0.9506666666666667,
+     "accepted_misattr_rate": 0.68,
+     "known_macro_f1_accepted": 0.9810338531196456
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.554828375,
+     "unknown_accept_rate": 0.9415,
+     "known_accept_rate": 0.9513333333333334,
+     "accepted_misattr_rate": 0.708,
+     "known_macro_f1_accepted": 0.9712859357204772
+    },
+    "seconds": 12.157768726348877
+   },
+   "2": {
+    "T": 0.9301837682723999,
+    "det_auroc_unseen_vs_real": 0.96519475,
+    "det_tpr_unseen_at_5pct_fpr": 0.8275,
+    "det_real_fpr_test_at_5pct": 0.0535,
+    "det_tpr_unseen_at_1pct_fpr": 0.6845,
+    "det_real_fpr_test_at_1pct": 0.007,
+    "pred_as_real_rate": 0.253,
+    "closed_confident_misattr_rate": 0.58,
+    "closed_misattr_rate": 0.747,
+    "known_macro_f1": 0.9729662795983075,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.6946074166666667,
+     "unknown_accept_rate": 0.8415,
+     "known_accept_rate": 0.9535,
+     "accepted_misattr_rate": 0.6585,
+     "known_macro_f1_accepted": 0.9882450307450307
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.6947674166666667,
+     "unknown_accept_rate": 0.8395,
+     "known_accept_rate": 0.953,
+     "accepted_misattr_rate": 0.657,
+     "known_macro_f1_accepted": 0.9882388391678308
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.64673475,
+     "unknown_accept_rate": 0.8925,
+     "known_accept_rate": 0.9556666666666667,
+     "accepted_misattr_rate": 0.679,
+     "known_macro_f1_accepted": 0.9804242327998488
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.560129125,
+     "unknown_accept_rate": 0.9235,
+     "known_accept_rate": 0.9505,
+     "accepted_misattr_rate": 0.699,
+     "known_macro_f1_accepted": 0.9736233160398909
+    },
+    "seconds": 13.466695308685303
+   },
+   "3": {
+    "T": 0.9452946782112122,
+    "det_auroc_unseen_vs_real": 0.9699968750000001,
+    "det_tpr_unseen_at_5pct_fpr": 0.8465,
+    "det_real_fpr_test_at_5pct": 0.049,
+    "det_tpr_unseen_at_1pct_fpr": 0.68,
+    "det_real_fpr_test_at_1pct": 0.008,
+    "pred_as_real_rate": 0.238,
+    "closed_confident_misattr_rate": 0.585,
+    "closed_misattr_rate": 0.762,
+    "known_macro_f1": 0.970982172028804,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.6886859166666667,
+     "unknown_accept_rate": 0.8145,
+     "known_accept_rate": 0.9485,
+     "accepted_misattr_rate": 0.6535,
+     "known_macro_f1_accepted": 0.9876570302921749
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.6888318333333333,
+     "unknown_accept_rate": 0.8145,
+     "known_accept_rate": 0.9485,
+     "accepted_misattr_rate": 0.654,
+     "known_macro_f1_accepted": 0.9876570302921749
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.6330179166666666,
+     "unknown_accept_rate": 0.891,
+     "known_accept_rate": 0.9508333333333333,
+     "accepted_misattr_rate": 0.6945,
+     "known_macro_f1_accepted": 0.9813675233697953
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.5699932083333333,
+     "unknown_accept_rate": 0.9245,
+     "known_accept_rate": 0.9516666666666667,
+     "accepted_misattr_rate": 0.7125,
+     "known_macro_f1_accepted": 0.9716678914331379
+    },
+    "seconds": 13.0659818649292
+   },
+   "4": {
+    "T": 0.9176250696182251,
+    "det_auroc_unseen_vs_real": 0.9696408750000001,
+    "det_tpr_unseen_at_5pct_fpr": 0.8535,
+    "det_real_fpr_test_at_5pct": 0.048,
+    "det_tpr_unseen_at_1pct_fpr": 0.7065,
+    "det_real_fpr_test_at_1pct": 0.009,
+    "pred_as_real_rate": 0.2405,
+    "closed_confident_misattr_rate": 0.5815,
+    "closed_misattr_rate": 0.7595,
+    "known_macro_f1": 0.974133640062535,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.6995710833333333,
+     "unknown_accept_rate": 0.7935,
+     "known_accept_rate": 0.9458333333333333,
+     "accepted_misattr_rate": 0.642,
+     "known_macro_f1_accepted": 0.9902710003412235
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.6997846666666667,
+     "unknown_accept_rate": 0.7925,
+     "known_accept_rate": 0.946,
+     "accepted_misattr_rate": 0.641,
+     "known_macro_f1_accepted": 0.9902728872680536
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.6437470833333334,
+     "unknown_accept_rate": 0.895,
+     "known_accept_rate": 0.9501666666666667,
+     "accepted_misattr_rate": 0.696,
+     "known_macro_f1_accepted": 0.9836411359502207
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.5618475416666666,
+     "unknown_accept_rate": 0.9175,
+     "known_accept_rate": 0.95,
+     "accepted_misattr_rate": 0.704,
+     "known_macro_f1_accepted": 0.9737574773876637
+    },
+    "seconds": 12.626262187957764
+   }
+  }
+ },
+ "forensic_gbm": {
+  "1": {
+   "0": {
+    "T": 1.1162338256835938,
+    "det_auroc_unseen_vs_real": 0.5807185,
+    "det_tpr_unseen_at_5pct_fpr": 0.0285,
+    "det_real_fpr_test_at_5pct": 0.0435,
+    "det_tpr_unseen_at_1pct_fpr": 0.0065,
+    "det_real_fpr_test_at_1pct": 0.0115,
+    "pred_as_real_rate": 0.461,
+    "closed_confident_misattr_rate": 0.0,
+    "closed_misattr_rate": 0.539,
+    "known_macro_f1": 0.5272723627114414,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.53572325,
+     "unknown_accept_rate": 0.954,
+     "known_accept_rate": 0.96,
+     "accepted_misattr_rate": 0.5085,
+     "known_macro_f1_accepted": 0.5352060856733231
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.53702,
+     "unknown_accept_rate": 0.9545,
+     "known_accept_rate": 0.9598333333333333,
+     "accepted_misattr_rate": 0.5085,
+     "known_macro_f1_accepted": 0.5354797000115002
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.44717108333333333,
+     "unknown_accept_rate": 0.9645,
+     "known_accept_rate": 0.9448333333333333,
+     "accepted_misattr_rate": 0.5335,
+     "known_macro_f1_accepted": 0.511577834224025
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.4453292916666667,
+     "unknown_accept_rate": 0.972,
+     "known_accept_rate": 0.9553333333333334,
+     "accepted_misattr_rate": 0.522,
+     "known_macro_f1_accepted": 0.527091642912504
+    },
+    "seconds": 2.032799243927002
+   },
+   "1": {
+    "T": 1.0517449378967285,
+    "det_auroc_unseen_vs_real": 0.59536725,
+    "det_tpr_unseen_at_5pct_fpr": 0.0335,
+    "det_real_fpr_test_at_5pct": 0.0575,
+    "det_tpr_unseen_at_1pct_fpr": 0.006,
+    "det_real_fpr_test_at_1pct": 0.011,
+    "pred_as_real_rate": 0.4215,
+    "closed_confident_misattr_rate": 0.0,
+    "closed_misattr_rate": 0.5785,
+    "known_macro_f1": 0.5204070869288191,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.5440070833333334,
+     "unknown_accept_rate": 0.9485,
+     "known_accept_rate": 0.955,
+     "accepted_misattr_rate": 0.5455,
+     "known_macro_f1_accepted": 0.5280304403119714
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.54440525,
+     "unknown_accept_rate": 0.9485,
+     "known_accept_rate": 0.9548333333333333,
+     "accepted_misattr_rate": 0.5455,
+     "known_macro_f1_accepted": 0.5281193526184498
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.44731766666666667,
+     "unknown_accept_rate": 0.9585,
+     "known_accept_rate": 0.9456666666666667,
+     "accepted_misattr_rate": 0.568,
+     "known_macro_f1_accepted": 0.5079370765396465
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.44928445833333336,
+     "unknown_accept_rate": 0.967,
+     "known_accept_rate": 0.9455,
+     "accepted_misattr_rate": 0.5585,
+     "known_macro_f1_accepted": 0.5230949760692668
+    },
+    "seconds": 1.600231647491455
+   },
+   "2": {
+    "T": 0.9683029055595398,
+    "det_auroc_unseen_vs_real": 0.59043025,
+    "det_tpr_unseen_at_5pct_fpr": 0.0285,
+    "det_real_fpr_test_at_5pct": 0.0385,
+    "det_tpr_unseen_at_1pct_fpr": 0.0055,
+    "det_real_fpr_test_at_1pct": 0.011,
+    "pred_as_real_rate": 0.4355,
+    "closed_confident_misattr_rate": 0.0,
+    "closed_misattr_rate": 0.5645,
+    "known_macro_f1": 0.5166133252424306,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.53758125,
+     "unknown_accept_rate": 0.9485,
+     "known_accept_rate": 0.9568333333333333,
+     "accepted_misattr_rate": 0.531,
+     "known_macro_f1_accepted": 0.5252211565181181
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.5371723333333334,
+     "unknown_accept_rate": 0.9485,
+     "known_accept_rate": 0.9566666666666667,
+     "accepted_misattr_rate": 0.531,
+     "known_macro_f1_accepted": 0.5251498898862357
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.5562573333333334,
+     "unknown_accept_rate": 0.951,
+     "known_accept_rate": 0.9573333333333334,
+     "accepted_misattr_rate": 0.5335,
+     "known_macro_f1_accepted": 0.5244282991895662
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.4459440416666667,
+     "unknown_accept_rate": 0.972,
+     "known_accept_rate": 0.945,
+     "accepted_misattr_rate": 0.5485,
+     "known_macro_f1_accepted": 0.5160876910765059
+    },
+    "seconds": 1.7059407234191895
+   },
+   "3": {
+    "T": 0.9416811466217041,
+    "det_auroc_unseen_vs_real": 0.59094775,
+    "det_tpr_unseen_at_5pct_fpr": 0.0275,
+    "det_real_fpr_test_at_5pct": 0.0445,
+    "det_tpr_unseen_at_1pct_fpr": 0.0065,
+    "det_real_fpr_test_at_1pct": 0.01,
+    "pred_as_real_rate": 0.464,
+    "closed_confident_misattr_rate": 0.0,
+    "closed_misattr_rate": 0.536,
+    "known_macro_f1": 0.5164536364734517,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.5478980833333333,
+     "unknown_accept_rate": 0.9365,
+     "known_accept_rate": 0.9481666666666667,
+     "accepted_misattr_rate": 0.4985,
+     "known_macro_f1_accepted": 0.5243264784060304
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.5472794999999999,
+     "unknown_accept_rate": 0.9365,
+     "known_accept_rate": 0.9485,
+     "accepted_misattr_rate": 0.4985,
+     "known_macro_f1_accepted": 0.5245022854252086
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.5617738333333333,
+     "unknown_accept_rate": 0.942,
+     "known_accept_rate": 0.952,
+     "accepted_misattr_rate": 0.502,
+     "known_macro_f1_accepted": 0.5237179763984715
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.42879883333333335,
+     "unknown_accept_rate": 0.97,
+     "known_accept_rate": 0.9505,
+     "accepted_misattr_rate": 0.5225,
+     "known_macro_f1_accepted": 0.5185340449406791
+    },
+    "seconds": 1.1900947093963623
+   },
+   "4": {
+    "T": 0.934532105922699,
+    "det_auroc_unseen_vs_real": 0.571985,
+    "det_tpr_unseen_at_5pct_fpr": 0.0305,
+    "det_real_fpr_test_at_5pct": 0.045,
+    "det_tpr_unseen_at_1pct_fpr": 0.004,
+    "det_real_fpr_test_at_1pct": 0.0105,
+    "pred_as_real_rate": 0.4605,
+    "closed_confident_misattr_rate": 0.0,
+    "closed_misattr_rate": 0.5395,
+    "known_macro_f1": 0.5204054410532165,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.54985,
+     "unknown_accept_rate": 0.941,
+     "known_accept_rate": 0.9473333333333334,
+     "accepted_misattr_rate": 0.498,
+     "known_macro_f1_accepted": 0.5277094620337422
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.5490159166666667,
+     "unknown_accept_rate": 0.9405,
+     "known_accept_rate": 0.9471666666666667,
+     "accepted_misattr_rate": 0.4975,
+     "known_macro_f1_accepted": 0.5278040260525505
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.5674839166666666,
+     "unknown_accept_rate": 0.936,
+     "known_accept_rate": 0.9463333333333334,
+     "accepted_misattr_rate": 0.496,
+     "known_macro_f1_accepted": 0.5268434068256443
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.4440883333333333,
+     "unknown_accept_rate": 0.9625,
+     "known_accept_rate": 0.9381666666666667,
+     "accepted_misattr_rate": 0.516,
+     "known_macro_f1_accepted": 0.520077553631413
+    },
+    "seconds": 1.3382174968719482
+   }
+  },
+  "2": {
+   "0": {
+    "T": 0.9827218055725098,
+    "det_auroc_unseen_vs_real": 0.693657,
+    "det_tpr_unseen_at_5pct_fpr": 0.1635,
+    "det_real_fpr_test_at_5pct": 0.045,
+    "det_tpr_unseen_at_1pct_fpr": 0.031,
+    "det_real_fpr_test_at_1pct": 0.01,
+    "pred_as_real_rate": 0.29,
+    "closed_confident_misattr_rate": 0.042,
+    "closed_misattr_rate": 0.71,
+    "known_macro_f1": 0.649250578582221,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.5465123333333334,
+     "unknown_accept_rate": 0.947,
+     "known_accept_rate": 0.9543333333333334,
+     "accepted_misattr_rate": 0.675,
+     "known_macro_f1_accepted": 0.6606758386572199
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.5465669166666667,
+     "unknown_accept_rate": 0.9475,
+     "known_accept_rate": 0.9543333333333334,
+     "accepted_misattr_rate": 0.675,
+     "known_macro_f1_accepted": 0.6606758386572199
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.5428711666666667,
+     "unknown_accept_rate": 0.949,
+     "known_accept_rate": 0.955,
+     "accepted_misattr_rate": 0.6775,
+     "known_macro_f1_accepted": 0.6609710151815409
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.498981625,
+     "unknown_accept_rate": 0.9725,
+     "known_accept_rate": 0.9531666666666667,
+     "accepted_misattr_rate": 0.6915,
+     "known_macro_f1_accepted": 0.6479593946668496
+    },
+    "seconds": 1.829139232635498
+   },
+   "1": {
+    "T": 1.0273011922836304,
+    "det_auroc_unseen_vs_real": 0.67259725,
+    "det_tpr_unseen_at_5pct_fpr": 0.159,
+    "det_real_fpr_test_at_5pct": 0.0575,
+    "det_tpr_unseen_at_1pct_fpr": 0.025,
+    "det_real_fpr_test_at_1pct": 0.011,
+    "pred_as_real_rate": 0.2825,
+    "closed_confident_misattr_rate": 0.026,
+    "closed_misattr_rate": 0.7175,
+    "known_macro_f1": 0.6401746475446063,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.5564211666666666,
+     "unknown_accept_rate": 0.9445,
+     "known_accept_rate": 0.9526666666666667,
+     "accepted_misattr_rate": 0.68,
+     "known_macro_f1_accepted": 0.6536704240142247
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.55638525,
+     "unknown_accept_rate": 0.9445,
+     "known_accept_rate": 0.9526666666666667,
+     "accepted_misattr_rate": 0.68,
+     "known_macro_f1_accepted": 0.6536704240142247
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.445873,
+     "unknown_accept_rate": 0.9835,
+     "known_accept_rate": 0.9508333333333333,
+     "accepted_misattr_rate": 0.701,
+     "known_macro_f1_accepted": 0.6281585221491454
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.49859766666666666,
+     "unknown_accept_rate": 0.9565,
+     "known_accept_rate": 0.9526666666666667,
+     "accepted_misattr_rate": 0.689,
+     "known_macro_f1_accepted": 0.640770512130467
+    },
+    "seconds": 1.52968168258667
+   },
+   "2": {
+    "T": 1.0746874809265137,
+    "det_auroc_unseen_vs_real": 0.68964875,
+    "det_tpr_unseen_at_5pct_fpr": 0.153,
+    "det_real_fpr_test_at_5pct": 0.055,
+    "det_tpr_unseen_at_1pct_fpr": 0.037,
+    "det_real_fpr_test_at_1pct": 0.011,
+    "pred_as_real_rate": 0.291,
+    "closed_confident_misattr_rate": 0.0395,
+    "closed_misattr_rate": 0.709,
+    "known_macro_f1": 0.6516170088481138,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.5431948333333334,
+     "unknown_accept_rate": 0.942,
+     "known_accept_rate": 0.9521666666666667,
+     "accepted_misattr_rate": 0.6695,
+     "known_macro_f1_accepted": 0.6644118607821796
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.5430425833333333,
+     "unknown_accept_rate": 0.943,
+     "known_accept_rate": 0.9528333333333333,
+     "accepted_misattr_rate": 0.6705,
+     "known_macro_f1_accepted": 0.6643162626606975
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.4590221666666667,
+     "unknown_accept_rate": 0.978,
+     "known_accept_rate": 0.9535,
+     "accepted_misattr_rate": 0.688,
+     "known_macro_f1_accepted": 0.6397412398479033
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.49550120833333333,
+     "unknown_accept_rate": 0.9605,
+     "known_accept_rate": 0.9465,
+     "accepted_misattr_rate": 0.682,
+     "known_macro_f1_accepted": 0.6509296657203746
+    },
+    "seconds": 2.3455965518951416
+   },
+   "3": {
+    "T": 1.007184624671936,
+    "det_auroc_unseen_vs_real": 0.69346375,
+    "det_tpr_unseen_at_5pct_fpr": 0.1665,
+    "det_real_fpr_test_at_5pct": 0.0535,
+    "det_tpr_unseen_at_1pct_fpr": 0.0335,
+    "det_real_fpr_test_at_1pct": 0.0135,
+    "pred_as_real_rate": 0.296,
+    "closed_confident_misattr_rate": 0.0255,
+    "closed_misattr_rate": 0.704,
+    "known_macro_f1": 0.6494428507377044,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.5559032500000001,
+     "unknown_accept_rate": 0.9325,
+     "known_accept_rate": 0.9503333333333334,
+     "accepted_misattr_rate": 0.6615,
+     "known_macro_f1_accepted": 0.6614001997170692
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.5558979166666667,
+     "unknown_accept_rate": 0.9325,
+     "known_accept_rate": 0.9503333333333334,
+     "accepted_misattr_rate": 0.6615,
+     "known_macro_f1_accepted": 0.6614001997170692
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.44674349999999996,
+     "unknown_accept_rate": 0.985,
+     "known_accept_rate": 0.9515,
+     "accepted_misattr_rate": 0.6895,
+     "known_macro_f1_accepted": 0.6374220478642983
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.5070382083333334,
+     "unknown_accept_rate": 0.9715,
+     "known_accept_rate": 0.9528333333333333,
+     "accepted_misattr_rate": 0.685,
+     "known_macro_f1_accepted": 0.6510272289241986
+    },
+    "seconds": 2.301752805709839
+   },
+   "4": {
+    "T": 1.0206984281539917,
+    "det_auroc_unseen_vs_real": 0.69079475,
+    "det_tpr_unseen_at_5pct_fpr": 0.161,
+    "det_real_fpr_test_at_5pct": 0.0365,
+    "det_tpr_unseen_at_1pct_fpr": 0.0245,
+    "det_real_fpr_test_at_1pct": 0.006,
+    "pred_as_real_rate": 0.286,
+    "closed_confident_misattr_rate": 0.037,
+    "closed_misattr_rate": 0.714,
+    "known_macro_f1": 0.6568042037297791,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.5351369166666667,
+     "unknown_accept_rate": 0.946,
+     "known_accept_rate": 0.9486666666666667,
+     "accepted_misattr_rate": 0.679,
+     "known_macro_f1_accepted": 0.669814215043897
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.5351386666666667,
+     "unknown_accept_rate": 0.946,
+     "known_accept_rate": 0.9486666666666667,
+     "accepted_misattr_rate": 0.679,
+     "known_macro_f1_accepted": 0.669814215043897
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.4642453333333333,
+     "unknown_accept_rate": 0.976,
+     "known_accept_rate": 0.9468333333333333,
+     "accepted_misattr_rate": 0.69,
+     "known_macro_f1_accepted": 0.643062634173141
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.4996476666666667,
+     "unknown_accept_rate": 0.9555,
+     "known_accept_rate": 0.941,
+     "accepted_misattr_rate": 0.687,
+     "known_macro_f1_accepted": 0.6578681479274376
+    },
+    "seconds": 2.4403185844421387
+   }
+  },
+  "3": {
+   "0": {
+    "T": 0.97073894739151,
+    "det_auroc_unseen_vs_real": 0.647538,
+    "det_tpr_unseen_at_5pct_fpr": 0.132,
+    "det_real_fpr_test_at_5pct": 0.053,
+    "det_tpr_unseen_at_1pct_fpr": 0.028,
+    "det_real_fpr_test_at_1pct": 0.0135,
+    "pred_as_real_rate": 0.347,
+    "closed_confident_misattr_rate": 0.0365,
+    "closed_misattr_rate": 0.653,
+    "known_macro_f1": 0.648739561225599,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.5043778333333334,
+     "unknown_accept_rate": 0.9615,
+     "known_accept_rate": 0.9455,
+     "accepted_misattr_rate": 0.6255,
+     "known_macro_f1_accepted": 0.6664704572137583
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.5051558333333334,
+     "unknown_accept_rate": 0.9615,
+     "known_accept_rate": 0.9455,
+     "accepted_misattr_rate": 0.6255,
+     "known_macro_f1_accepted": 0.6664704572137583
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.47590125,
+     "unknown_accept_rate": 0.9595,
+     "known_accept_rate": 0.944,
+     "accepted_misattr_rate": 0.6235,
+     "known_macro_f1_accepted": 0.6661963521167898
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.5427419583333334,
+     "unknown_accept_rate": 0.9465,
+     "known_accept_rate": 0.9508333333333333,
+     "accepted_misattr_rate": 0.629,
+     "known_macro_f1_accepted": 0.6458873527075362
+    },
+    "seconds": 2.173124074935913
+   },
+   "1": {
+    "T": 1.0347070693969727,
+    "det_auroc_unseen_vs_real": 0.63877875,
+    "det_tpr_unseen_at_5pct_fpr": 0.1265,
+    "det_real_fpr_test_at_5pct": 0.062,
+    "det_tpr_unseen_at_1pct_fpr": 0.023,
+    "det_real_fpr_test_at_1pct": 0.011,
+    "pred_as_real_rate": 0.345,
+    "closed_confident_misattr_rate": 0.0225,
+    "closed_misattr_rate": 0.655,
+    "known_macro_f1": 0.6454084034209359,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.5235331666666667,
+     "unknown_accept_rate": 0.9525,
+     "known_accept_rate": 0.9541666666666667,
+     "accepted_misattr_rate": 0.6225,
+     "known_macro_f1_accepted": 0.6573892318075586
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.5225791666666667,
+     "unknown_accept_rate": 0.952,
+     "known_accept_rate": 0.954,
+     "accepted_misattr_rate": 0.6225,
+     "known_macro_f1_accepted": 0.6574999074569928
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.5099634166666667,
+     "unknown_accept_rate": 0.974,
+     "known_accept_rate": 0.9548333333333333,
+     "accepted_misattr_rate": 0.6345,
+     "known_macro_f1_accepted": 0.6328251634402472
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.5479115,
+     "unknown_accept_rate": 0.951,
+     "known_accept_rate": 0.9441666666666667,
+     "accepted_misattr_rate": 0.6335,
+     "known_macro_f1_accepted": 0.6418990672513738
+    },
+    "seconds": 1.685624361038208
+   },
+   "2": {
+    "T": 1.006249189376831,
+    "det_auroc_unseen_vs_real": 0.6523442500000001,
+    "det_tpr_unseen_at_5pct_fpr": 0.141,
+    "det_real_fpr_test_at_5pct": 0.0555,
+    "det_tpr_unseen_at_1pct_fpr": 0.017,
+    "det_real_fpr_test_at_1pct": 0.013,
+    "pred_as_real_rate": 0.3445,
+    "closed_confident_misattr_rate": 0.04,
+    "closed_misattr_rate": 0.6555,
+    "known_macro_f1": 0.6523133243362813,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.5187660833333333,
+     "unknown_accept_rate": 0.9545,
+     "known_accept_rate": 0.949,
+     "accepted_misattr_rate": 0.6255,
+     "known_macro_f1_accepted": 0.6683959416518596
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.5185945000000001,
+     "unknown_accept_rate": 0.9545,
+     "known_accept_rate": 0.949,
+     "accepted_misattr_rate": 0.6255,
+     "known_macro_f1_accepted": 0.6683959416518596
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.5134594166666667,
+     "unknown_accept_rate": 0.967,
+     "known_accept_rate": 0.9491666666666667,
+     "accepted_misattr_rate": 0.63,
+     "known_macro_f1_accepted": 0.6409585499694418
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.5448177083333333,
+     "unknown_accept_rate": 0.9405,
+     "known_accept_rate": 0.949,
+     "accepted_misattr_rate": 0.6265,
+     "known_macro_f1_accepted": 0.6497921196181314
+    },
+    "seconds": 2.5392050743103027
+   },
+   "3": {
+    "T": 0.9486149549484253,
+    "det_auroc_unseen_vs_real": 0.6440885000000001,
+    "det_tpr_unseen_at_5pct_fpr": 0.138,
+    "det_real_fpr_test_at_5pct": 0.0645,
+    "det_tpr_unseen_at_1pct_fpr": 0.0485,
+    "det_real_fpr_test_at_1pct": 0.018,
+    "pred_as_real_rate": 0.354,
+    "closed_confident_misattr_rate": 0.039,
+    "closed_misattr_rate": 0.646,
+    "known_macro_f1": 0.6396364119590818,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.5081021666666666,
+     "unknown_accept_rate": 0.9515,
+     "known_accept_rate": 0.953,
+     "accepted_misattr_rate": 0.6135,
+     "known_macro_f1_accepted": 0.6505880695809229
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.5095880833333333,
+     "unknown_accept_rate": 0.9515,
+     "known_accept_rate": 0.9528333333333333,
+     "accepted_misattr_rate": 0.6135,
+     "known_macro_f1_accepted": 0.6505180941112125
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.47803075,
+     "unknown_accept_rate": 0.9515,
+     "known_accept_rate": 0.9476666666666667,
+     "accepted_misattr_rate": 0.6125,
+     "known_macro_f1_accepted": 0.6521145948433865
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.5548409583333334,
+     "unknown_accept_rate": 0.9455,
+     "known_accept_rate": 0.9561666666666667,
+     "accepted_misattr_rate": 0.618,
+     "known_macro_f1_accepted": 0.6391949608652104
+    },
+    "seconds": 1.877755880355835
+   },
+   "4": {
+    "T": 0.9482125639915466,
+    "det_auroc_unseen_vs_real": 0.6602997500000001,
+    "det_tpr_unseen_at_5pct_fpr": 0.129,
+    "det_real_fpr_test_at_5pct": 0.042,
+    "det_tpr_unseen_at_1pct_fpr": 0.0205,
+    "det_real_fpr_test_at_1pct": 0.005,
+    "pred_as_real_rate": 0.332,
+    "closed_confident_misattr_rate": 0.0275,
+    "closed_misattr_rate": 0.668,
+    "known_macro_f1": 0.6504731388261868,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.504417,
+     "unknown_accept_rate": 0.9625,
+     "known_accept_rate": 0.956,
+     "accepted_misattr_rate": 0.6465,
+     "known_macro_f1_accepted": 0.6620072438466407
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.5057140833333333,
+     "unknown_accept_rate": 0.9625,
+     "known_accept_rate": 0.9558333333333333,
+     "accepted_misattr_rate": 0.6465,
+     "known_macro_f1_accepted": 0.6619430154872967
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.4776108333333334,
+     "unknown_accept_rate": 0.965,
+     "known_accept_rate": 0.9545,
+     "accepted_misattr_rate": 0.6445,
+     "known_macro_f1_accepted": 0.6624240307758255
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.5400001666666666,
+     "unknown_accept_rate": 0.9335,
+     "known_accept_rate": 0.9425,
+     "accepted_misattr_rate": 0.634,
+     "known_macro_f1_accepted": 0.6475074019218435
+    },
+    "seconds": 2.0402355194091797
+   }
+  }
+ },
+ "full": {
+  "1": {
+   "0": {
+    "T": 0.994998037815094,
+    "det_auroc_unseen_vs_real": 0.9661305,
+    "det_tpr_unseen_at_5pct_fpr": 0.838,
+    "det_real_fpr_test_at_5pct": 0.0485,
+    "det_tpr_unseen_at_1pct_fpr": 0.678,
+    "det_real_fpr_test_at_1pct": 0.012,
+    "pred_as_real_rate": 0.177,
+    "closed_confident_misattr_rate": 0.5815,
+    "closed_misattr_rate": 0.823,
+    "known_macro_f1": 0.9300967964908803,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.636039375,
+     "unknown_accept_rate": 0.917,
+     "known_accept_rate": 0.9543333333333334,
+     "accepted_misattr_rate": 0.7735,
+     "known_macro_f1_accepted": 0.94995384870932
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.6359803333333334,
+     "unknown_accept_rate": 0.9175,
+     "known_accept_rate": 0.9543333333333334,
+     "accepted_misattr_rate": 0.774,
+     "known_macro_f1_accepted": 0.94995384870932
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.7068229583333334,
+     "unknown_accept_rate": 0.873,
+     "known_accept_rate": 0.9525,
+     "accepted_misattr_rate": 0.7345,
+     "known_macro_f1_accepted": 0.9442915139886455
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.6430779999999999,
+     "unknown_accept_rate": 0.953,
+     "known_accept_rate": 0.9633333333333334,
+     "accepted_misattr_rate": 0.783,
+     "known_macro_f1_accepted": 0.9315067261443645
+    },
+    "seconds": 13.079240560531616
+   },
+   "1": {
+    "T": 1.0652859210968018,
+    "det_auroc_unseen_vs_real": 0.961727625,
+    "det_tpr_unseen_at_5pct_fpr": 0.812,
+    "det_real_fpr_test_at_5pct": 0.052,
+    "det_tpr_unseen_at_1pct_fpr": 0.614,
+    "det_real_fpr_test_at_1pct": 0.009,
+    "pred_as_real_rate": 0.1845,
+    "closed_confident_misattr_rate": 0.5695,
+    "closed_misattr_rate": 0.8155,
+    "known_macro_f1": 0.9239252623606973,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.63396825,
+     "unknown_accept_rate": 0.9075,
+     "known_accept_rate": 0.9451666666666667,
+     "accepted_misattr_rate": 0.7605,
+     "known_macro_f1_accepted": 0.9487998023739131
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.6346452083333334,
+     "unknown_accept_rate": 0.907,
+     "known_accept_rate": 0.9451666666666667,
+     "accepted_misattr_rate": 0.76,
+     "known_macro_f1_accepted": 0.9491563442757864
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.7056847500000001,
+     "unknown_accept_rate": 0.8925,
+     "known_accept_rate": 0.9503333333333334,
+     "accepted_misattr_rate": 0.742,
+     "known_macro_f1_accepted": 0.9405615914661013
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.64401975,
+     "unknown_accept_rate": 0.952,
+     "known_accept_rate": 0.954,
+     "accepted_misattr_rate": 0.779,
+     "known_macro_f1_accepted": 0.924477273746783
+    },
+    "seconds": 12.178452968597412
+   },
+   "2": {
+    "T": 0.9830669164657593,
+    "det_auroc_unseen_vs_real": 0.970426625,
+    "det_tpr_unseen_at_5pct_fpr": 0.849,
+    "det_real_fpr_test_at_5pct": 0.048,
+    "det_tpr_unseen_at_1pct_fpr": 0.681,
+    "det_real_fpr_test_at_1pct": 0.0095,
+    "pred_as_real_rate": 0.157,
+    "closed_confident_misattr_rate": 0.6125,
+    "closed_misattr_rate": 0.843,
+    "known_macro_f1": 0.928323195479809,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.6231343333333335,
+     "unknown_accept_rate": 0.9005,
+     "known_accept_rate": 0.948,
+     "accepted_misattr_rate": 0.783,
+     "known_macro_f1_accepted": 0.9514887547273979
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.6229215,
+     "unknown_accept_rate": 0.901,
+     "known_accept_rate": 0.9478333333333333,
+     "accepted_misattr_rate": 0.7835,
+     "known_macro_f1_accepted": 0.9514767606524709
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.705814625,
+     "unknown_accept_rate": 0.871,
+     "known_accept_rate": 0.9516666666666667,
+     "accepted_misattr_rate": 0.7465,
+     "known_macro_f1_accepted": 0.9415445853848207
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.6487605833333333,
+     "unknown_accept_rate": 0.942,
+     "known_accept_rate": 0.9505,
+     "accepted_misattr_rate": 0.795,
+     "known_macro_f1_accepted": 0.9287896159096882
+    },
+    "seconds": 12.135038137435913
+   },
+   "3": {
+    "T": 1.008565902709961,
+    "det_auroc_unseen_vs_real": 0.960585875,
+    "det_tpr_unseen_at_5pct_fpr": 0.8115,
+    "det_real_fpr_test_at_5pct": 0.05,
+    "det_tpr_unseen_at_1pct_fpr": 0.646,
+    "det_real_fpr_test_at_1pct": 0.0125,
+    "pred_as_real_rate": 0.1925,
+    "closed_confident_misattr_rate": 0.5655,
+    "closed_misattr_rate": 0.8075,
+    "known_macro_f1": 0.9293722481853045,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.6320204166666666,
+     "unknown_accept_rate": 0.9145,
+     "known_accept_rate": 0.9516666666666667,
+     "accepted_misattr_rate": 0.754,
+     "known_macro_f1_accepted": 0.9495725076794539
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.6321165833333333,
+     "unknown_accept_rate": 0.914,
+     "known_accept_rate": 0.9513333333333334,
+     "accepted_misattr_rate": 0.754,
+     "known_macro_f1_accepted": 0.9497294774719446
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.7064349583333333,
+     "unknown_accept_rate": 0.8735,
+     "known_accept_rate": 0.9493333333333334,
+     "accepted_misattr_rate": 0.724,
+     "known_macro_f1_accepted": 0.9424545426253578
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.6366687916666667,
+     "unknown_accept_rate": 0.9495,
+     "known_accept_rate": 0.9473333333333334,
+     "accepted_misattr_rate": 0.769,
+     "known_macro_f1_accepted": 0.931071097254109
+    },
+    "seconds": 13.41745138168335
+   },
+   "4": {
+    "T": 1.0079602003097534,
+    "det_auroc_unseen_vs_real": 0.968365125,
+    "det_tpr_unseen_at_5pct_fpr": 0.845,
+    "det_real_fpr_test_at_5pct": 0.0545,
+    "det_tpr_unseen_at_1pct_fpr": 0.636,
+    "det_real_fpr_test_at_1pct": 0.0055,
+    "pred_as_real_rate": 0.175,
+    "closed_confident_misattr_rate": 0.597,
+    "closed_misattr_rate": 0.825,
+    "known_macro_f1": 0.9364916568708602,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.6256488750000001,
+     "unknown_accept_rate": 0.8985,
+     "known_accept_rate": 0.9451666666666667,
+     "accepted_misattr_rate": 0.766,
+     "known_macro_f1_accepted": 0.9578180587961834
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.6257397083333334,
+     "unknown_accept_rate": 0.8975,
+     "known_accept_rate": 0.9453333333333334,
+     "accepted_misattr_rate": 0.765,
+     "known_macro_f1_accepted": 0.957828703568604
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.6992705,
+     "unknown_accept_rate": 0.892,
+     "known_accept_rate": 0.9528333333333333,
+     "accepted_misattr_rate": 0.7465,
+     "known_macro_f1_accepted": 0.9489516658713414
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.6450755,
+     "unknown_accept_rate": 0.947,
+     "known_accept_rate": 0.9483333333333334,
+     "accepted_misattr_rate": 0.7815,
+     "known_macro_f1_accepted": 0.9387089232846924
+    },
+    "seconds": 11.353008270263672
+   }
+  },
+  "2": {
+   "0": {
+    "T": 0.8820898532867432,
+    "det_auroc_unseen_vs_real": 0.9903210000000001,
+    "det_tpr_unseen_at_5pct_fpr": 0.955,
+    "det_real_fpr_test_at_5pct": 0.0585,
+    "det_tpr_unseen_at_1pct_fpr": 0.8705,
+    "det_real_fpr_test_at_1pct": 0.0135,
+    "pred_as_real_rate": 0.064,
+    "closed_confident_misattr_rate": 0.729,
+    "closed_misattr_rate": 0.936,
+    "known_macro_f1": 0.970139315873853,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.6334621666666667,
+     "unknown_accept_rate": 0.836,
+     "known_accept_rate": 0.955,
+     "accepted_misattr_rate": 0.809,
+     "known_macro_f1_accepted": 0.9846113964155337
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.6329187916666666,
+     "unknown_accept_rate": 0.838,
+     "known_accept_rate": 0.9556666666666667,
+     "accepted_misattr_rate": 0.81,
+     "known_macro_f1_accepted": 0.9848023442493802
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.6516955,
+     "unknown_accept_rate": 0.7355,
+     "known_accept_rate": 0.9541666666666667,
+     "accepted_misattr_rate": 0.718,
+     "known_macro_f1_accepted": 0.9789769114425099
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.48511529166666667,
+     "unknown_accept_rate": 0.9745,
+     "known_accept_rate": 0.9578333333333333,
+     "accepted_misattr_rate": 0.913,
+     "known_macro_f1_accepted": 0.9710631100825787
+    },
+    "seconds": 11.712083101272583
+   },
+   "1": {
+    "T": 1.014492154121399,
+    "det_auroc_unseen_vs_real": 0.9889825000000001,
+    "det_tpr_unseen_at_5pct_fpr": 0.9365,
+    "det_real_fpr_test_at_5pct": 0.049,
+    "det_tpr_unseen_at_1pct_fpr": 0.826,
+    "det_real_fpr_test_at_1pct": 0.011,
+    "pred_as_real_rate": 0.0695,
+    "closed_confident_misattr_rate": 0.7085,
+    "closed_misattr_rate": 0.9305,
+    "known_macro_f1": 0.9678305648084166,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.6122909583333334,
+     "unknown_accept_rate": 0.8305,
+     "known_accept_rate": 0.9456666666666667,
+     "accepted_misattr_rate": 0.805,
+     "known_macro_f1_accepted": 0.9851409475021119
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.61235025,
+     "unknown_accept_rate": 0.8305,
+     "known_accept_rate": 0.9456666666666667,
+     "accepted_misattr_rate": 0.805,
+     "known_macro_f1_accepted": 0.9851409475021119
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.6252543333333334,
+     "unknown_accept_rate": 0.7445,
+     "known_accept_rate": 0.9481666666666667,
+     "accepted_misattr_rate": 0.725,
+     "known_macro_f1_accepted": 0.9768625961258949
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.48648087500000003,
+     "unknown_accept_rate": 0.9685,
+     "known_accept_rate": 0.9516666666666667,
+     "accepted_misattr_rate": 0.9025,
+     "known_macro_f1_accepted": 0.9681310801808486
+    },
+    "seconds": 11.633790016174316
+   },
+   "2": {
+    "T": 0.9019644856452942,
+    "det_auroc_unseen_vs_real": 0.99006125,
+    "det_tpr_unseen_at_5pct_fpr": 0.9555,
+    "det_real_fpr_test_at_5pct": 0.056,
+    "det_tpr_unseen_at_1pct_fpr": 0.8615,
+    "det_real_fpr_test_at_1pct": 0.014,
+    "pred_as_real_rate": 0.0565,
+    "closed_confident_misattr_rate": 0.7295,
+    "closed_misattr_rate": 0.9435,
+    "known_macro_f1": 0.9703079108199191,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.6191915416666667,
+     "unknown_accept_rate": 0.832,
+     "known_accept_rate": 0.9508333333333333,
+     "accepted_misattr_rate": 0.806,
+     "known_macro_f1_accepted": 0.9871763309371456
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.6189085416666668,
+     "unknown_accept_rate": 0.834,
+     "known_accept_rate": 0.9511666666666667,
+     "accepted_misattr_rate": 0.808,
+     "known_macro_f1_accepted": 0.9870014259247256
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.6357437916666666,
+     "unknown_accept_rate": 0.7495,
+     "known_accept_rate": 0.95,
+     "accepted_misattr_rate": 0.73,
+     "known_macro_f1_accepted": 0.9785690095860363
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.486213125,
+     "unknown_accept_rate": 0.9645,
+     "known_accept_rate": 0.9478333333333333,
+     "accepted_misattr_rate": 0.911,
+     "known_macro_f1_accepted": 0.9713553848102934
+    },
+    "seconds": 12.159030437469482
+   },
+   "3": {
+    "T": 0.965811550617218,
+    "det_auroc_unseen_vs_real": 0.9901055,
+    "det_tpr_unseen_at_5pct_fpr": 0.9405,
+    "det_real_fpr_test_at_5pct": 0.0515,
+    "det_tpr_unseen_at_1pct_fpr": 0.863,
+    "det_real_fpr_test_at_1pct": 0.01,
+    "pred_as_real_rate": 0.0665,
+    "closed_confident_misattr_rate": 0.7205,
+    "closed_misattr_rate": 0.9335,
+    "known_macro_f1": 0.9669900189898725,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.6150742916666666,
+     "unknown_accept_rate": 0.8425,
+     "known_accept_rate": 0.9531666666666667,
+     "accepted_misattr_rate": 0.817,
+     "known_macro_f1_accepted": 0.9872653161638526
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.61496875,
+     "unknown_accept_rate": 0.843,
+     "known_accept_rate": 0.9531666666666667,
+     "accepted_misattr_rate": 0.818,
+     "known_macro_f1_accepted": 0.9872627553118244
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.635702,
+     "unknown_accept_rate": 0.7615,
+     "known_accept_rate": 0.9513333333333334,
+     "accepted_misattr_rate": 0.738,
+     "known_macro_f1_accepted": 0.9768365298989319
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.48599112499999997,
+     "unknown_accept_rate": 0.963,
+     "known_accept_rate": 0.9501666666666667,
+     "accepted_misattr_rate": 0.8995,
+     "known_macro_f1_accepted": 0.9677169000676619
+    },
+    "seconds": 11.61786150932312
+   },
+   "4": {
+    "T": 0.9464046955108643,
+    "det_auroc_unseen_vs_real": 0.9908669999999999,
+    "det_tpr_unseen_at_5pct_fpr": 0.9475,
+    "det_real_fpr_test_at_5pct": 0.045,
+    "det_tpr_unseen_at_1pct_fpr": 0.8395,
+    "det_real_fpr_test_at_1pct": 0.008,
+    "pred_as_real_rate": 0.064,
+    "closed_confident_misattr_rate": 0.729,
+    "closed_misattr_rate": 0.936,
+    "known_macro_f1": 0.9729988434900442,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.6300371666666666,
+     "unknown_accept_rate": 0.841,
+     "known_accept_rate": 0.953,
+     "accepted_misattr_rate": 0.8105,
+     "known_macro_f1_accepted": 0.9873935194754359
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.6298815416666667,
+     "unknown_accept_rate": 0.8415,
+     "known_accept_rate": 0.9533333333333334,
+     "accepted_misattr_rate": 0.811,
+     "known_macro_f1_accepted": 0.987400057227251
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.650125,
+     "unknown_accept_rate": 0.732,
+     "known_accept_rate": 0.947,
+     "accepted_misattr_rate": 0.715,
+     "known_macro_f1_accepted": 0.980527257702846
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.485487,
+     "unknown_accept_rate": 0.9645,
+     "known_accept_rate": 0.9493333333333334,
+     "accepted_misattr_rate": 0.903,
+     "known_macro_f1_accepted": 0.9730707387574876
+    },
+    "seconds": 12.739922046661377
+   }
+  },
+  "3": {
+   "0": {
+    "T": 0.8846465349197388,
+    "det_auroc_unseen_vs_real": 0.97005175,
+    "det_tpr_unseen_at_5pct_fpr": 0.866,
+    "det_real_fpr_test_at_5pct": 0.058,
+    "det_tpr_unseen_at_1pct_fpr": 0.7105,
+    "det_real_fpr_test_at_1pct": 0.0105,
+    "pred_as_real_rate": 0.2335,
+    "closed_confident_misattr_rate": 0.597,
+    "closed_misattr_rate": 0.7665,
+    "known_macro_f1": 0.9753165332007852,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.6883656666666667,
+     "unknown_accept_rate": 0.7915,
+     "known_accept_rate": 0.9445,
+     "accepted_misattr_rate": 0.645,
+     "known_macro_f1_accepted": 0.9891860406527396
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.6886980833333334,
+     "unknown_accept_rate": 0.792,
+     "known_accept_rate": 0.9443333333333334,
+     "accepted_misattr_rate": 0.6455,
+     "known_macro_f1_accepted": 0.9893610686493112
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.6304952916666666,
+     "unknown_accept_rate": 0.8855,
+     "known_accept_rate": 0.9435,
+     "accepted_misattr_rate": 0.6965,
+     "known_macro_f1_accepted": 0.9840519720534546
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.5725841666666667,
+     "unknown_accept_rate": 0.9335,
+     "known_accept_rate": 0.9586666666666667,
+     "accepted_misattr_rate": 0.7225,
+     "known_macro_f1_accepted": 0.975987782820059
+    },
+    "seconds": 12.339303255081177
+   },
+   "1": {
+    "T": 0.9495394825935364,
+    "det_auroc_unseen_vs_real": 0.963103125,
+    "det_tpr_unseen_at_5pct_fpr": 0.8325,
+    "det_real_fpr_test_at_5pct": 0.055,
+    "det_tpr_unseen_at_1pct_fpr": 0.659,
+    "det_real_fpr_test_at_1pct": 0.0085,
+    "pred_as_real_rate": 0.2505,
+    "closed_confident_misattr_rate": 0.576,
+    "closed_misattr_rate": 0.7495,
+    "known_macro_f1": 0.9708262356656158,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.6819388333333334,
+     "unknown_accept_rate": 0.816,
+     "known_accept_rate": 0.9511666666666667,
+     "accepted_misattr_rate": 0.645,
+     "known_macro_f1_accepted": 0.9864875564793173
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.6820628750000001,
+     "unknown_accept_rate": 0.817,
+     "known_accept_rate": 0.9515,
+     "accepted_misattr_rate": 0.6455,
+     "known_macro_f1_accepted": 0.9864934782572975
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.6285496666666667,
+     "unknown_accept_rate": 0.8895,
+     "known_accept_rate": 0.9511666666666667,
+     "accepted_misattr_rate": 0.6825,
+     "known_macro_f1_accepted": 0.981404687452074
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.5539467499999999,
+     "unknown_accept_rate": 0.9425,
+     "known_accept_rate": 0.951,
+     "accepted_misattr_rate": 0.7075,
+     "known_macro_f1_accepted": 0.9711154094303166
+    },
+    "seconds": 10.801836013793945
+   },
+   "2": {
+    "T": 0.9316030144691467,
+    "det_auroc_unseen_vs_real": 0.965283625,
+    "det_tpr_unseen_at_5pct_fpr": 0.8325,
+    "det_real_fpr_test_at_5pct": 0.055,
+    "det_tpr_unseen_at_1pct_fpr": 0.6825,
+    "det_real_fpr_test_at_1pct": 0.0075,
+    "pred_as_real_rate": 0.2515,
+    "closed_confident_misattr_rate": 0.5805,
+    "closed_misattr_rate": 0.7485,
+    "known_macro_f1": 0.9724646704614188,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.6965034583333334,
+     "unknown_accept_rate": 0.837,
+     "known_accept_rate": 0.9535,
+     "accepted_misattr_rate": 0.6525,
+     "known_macro_f1_accepted": 0.9885980244233541
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.6966442916666667,
+     "unknown_accept_rate": 0.836,
+     "known_accept_rate": 0.9535,
+     "accepted_misattr_rate": 0.652,
+     "known_macro_f1_accepted": 0.9887741194095797
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.6473412083333334,
+     "unknown_accept_rate": 0.8945,
+     "known_accept_rate": 0.9558333333333333,
+     "accepted_misattr_rate": 0.683,
+     "known_macro_f1_accepted": 0.9807789270595254
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.5599411666666667,
+     "unknown_accept_rate": 0.923,
+     "known_accept_rate": 0.9495,
+     "accepted_misattr_rate": 0.699,
+     "known_macro_f1_accepted": 0.9732521907282509
+    },
+    "seconds": 11.752343654632568
+   },
+   "3": {
+    "T": 0.9430761337280273,
+    "det_auroc_unseen_vs_real": 0.9700639999999999,
+    "det_tpr_unseen_at_5pct_fpr": 0.8435,
+    "det_real_fpr_test_at_5pct": 0.0465,
+    "det_tpr_unseen_at_1pct_fpr": 0.6745,
+    "det_real_fpr_test_at_1pct": 0.009,
+    "pred_as_real_rate": 0.237,
+    "closed_confident_misattr_rate": 0.58,
+    "closed_misattr_rate": 0.763,
+    "known_macro_f1": 0.9706523910683905,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.69095875,
+     "unknown_accept_rate": 0.8075,
+     "known_accept_rate": 0.9476666666666667,
+     "accepted_misattr_rate": 0.651,
+     "known_macro_f1_accepted": 0.9872894195085786
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.691105125,
+     "unknown_accept_rate": 0.808,
+     "known_accept_rate": 0.9478333333333333,
+     "accepted_misattr_rate": 0.652,
+     "known_macro_f1_accepted": 0.9872917815325136
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.6341074583333334,
+     "unknown_accept_rate": 0.894,
+     "known_accept_rate": 0.9526666666666667,
+     "accepted_misattr_rate": 0.6945,
+     "known_macro_f1_accepted": 0.980878898283447
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.5710790833333333,
+     "unknown_accept_rate": 0.9245,
+     "known_accept_rate": 0.9523333333333334,
+     "accepted_misattr_rate": 0.7145,
+     "known_macro_f1_accepted": 0.9715091270892738
+    },
+    "seconds": 12.809149742126465
+   },
+   "4": {
+    "T": 0.9164688587188721,
+    "det_auroc_unseen_vs_real": 0.969716,
+    "det_tpr_unseen_at_5pct_fpr": 0.8515,
+    "det_real_fpr_test_at_5pct": 0.0485,
+    "det_tpr_unseen_at_1pct_fpr": 0.7005,
+    "det_real_fpr_test_at_1pct": 0.008,
+    "pred_as_real_rate": 0.2395,
+    "closed_confident_misattr_rate": 0.581,
+    "closed_misattr_rate": 0.7605,
+    "known_macro_f1": 0.974809014718646,
+    "msp_uncal": {
+     "auroc_unknown_rejection": 0.7026474166666667,
+     "unknown_accept_rate": 0.799,
+     "known_accept_rate": 0.9485,
+     "accepted_misattr_rate": 0.6415,
+     "known_macro_f1_accepted": 0.9899414912888364
+    },
+    "msp": {
+     "auroc_unknown_rejection": 0.702864875,
+     "unknown_accept_rate": 0.8005,
+     "known_accept_rate": 0.9486666666666667,
+     "accepted_misattr_rate": 0.6425,
+     "known_macro_f1_accepted": 0.9897669175775744
+    },
+    "energy": {
+     "auroc_unknown_rejection": 0.6452079166666665,
+     "unknown_accept_rate": 0.891,
+     "known_accept_rate": 0.951,
+     "accepted_misattr_rate": 0.693,
+     "known_macro_f1_accepted": 0.9847152161147332
+    },
+    "maha": {
+     "auroc_unknown_rejection": 0.5650681666666667,
+     "unknown_accept_rate": 0.917,
+     "known_accept_rate": 0.9513333333333334,
+     "accepted_misattr_rate": 0.704,
+     "known_macro_f1_accepted": 0.9746903133615574
+    },
+    "seconds": 11.028075456619263
+   }
+  }
+ }
+}

@@ -1,0 +1,30 @@
+== bench_primitives
+Ed25519 0.027445 0.087576
+ML-DSA-44 0.062483 0.031397
+ML-DSA-65 0.082267 0.035878
+ML-DSA-87 0.121905 0.055426
+{'sha3_256': 560.1775984327572, 'sha256': 1771.0512174393168}
+== bench_bundle
+0.25 0.617724 1.142202 0.167191
+1 2.324773 2.243932 0.165398
+4 8.878989 8.805113 0.16652
+16 38.155381 35.608263 0.163834
+64 152.288127 149.991195 0.16934
+256 718.338537 669.813838 0.173769
+== bench_custody
+1 True 0.045222
+2 True 0.089774
+4 True 0.180352
+8 True 0.37682
+16 True 0.872922
+32 True 1.498505
+64 True 3.014403
+128 True 5.924971
+== chain_tamper
+Record field edit 0 / 1000
+Record deletion (interior) 0 / 1000
+Record reordering 0 / 1000
+Signature substitution 0 / 1000
+Bundle root substitution 0 / 1000
+Foreign record insertion 0 / 1000
+Tail truncation 1000 / 1000

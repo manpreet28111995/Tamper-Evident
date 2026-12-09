@@ -1,0 +1,237 @@
+{
+  "media_bytes": 1048576,
+  "chunk_bytes": 65536,
+  "suites": [
+    {
+      "suite": "ML-DSA-65",
+      "trials": 2000,
+      "benign": {
+        "accepted": 2000,
+        "total": 2000
+      },
+      "attacks": [
+        {
+          "attack": "Media bit flip",
+          "trials": 2000,
+          "accepted": 0
+        },
+        {
+          "attack": "Media truncation",
+          "trials": 2000,
+          "accepted": 0
+        },
+        {
+          "attack": "Media extension",
+          "trials": 2000,
+          "accepted": 0
+        },
+        {
+          "attack": "Chunk reordering",
+          "trials": 2000,
+          "accepted": 0
+        },
+        {
+          "attack": "Detection label flip",
+          "trials": 2000,
+          "accepted": 0
+        },
+        {
+          "attack": "Detection score edit",
+          "trials": 2000,
+          "accepted": 0
+        },
+        {
+          "attack": "Attribution class change",
+          "trials": 2000,
+          "accepted": 0
+        },
+        {
+          "attack": "Abstention flag flip",
+          "trials": 2000,
+          "accepted": 0
+        },
+        {
+          "attack": "Probability vector edit",
+          "trials": 2000,
+          "accepted": 0
+        },
+        {
+          "attack": "Threshold edit",
+          "trials": 2000,
+          "accepted": 0
+        },
+        {
+          "attack": "Temperature edit",
+          "trials": 2000,
+          "accepted": 0
+        },
+        {
+          "attack": "Timestamp back-dating",
+          "trials": 2000,
+          "accepted": 0
+        },
+        {
+          "attack": "Model-version swap",
+          "trials": 2000,
+          "accepted": 0
+        },
+        {
+          "attack": "Case identifier replay",
+          "trials": 2000,
+          "accepted": 0
+        },
+        {
+          "attack": "Header count edit",
+          "trials": 2000,
+          "accepted": 0
+        },
+        {
+          "attack": "Signature bit flip",
+          "trials": 2000,
+          "accepted": 0
+        },
+        {
+          "attack": "Verification under wrong key",
+          "trials": 2000,
+          "accepted": 0
+        },
+        {
+          "attack": "Signature transplant",
+          "trials": 2000,
+          "accepted": 0
+        }
+      ]
+    },
+    {
+      "suite": "Ed25519",
+      "trials": 500,
+      "benign": {
+        "accepted": 500,
+        "total": 500
+      },
+      "attacks": [
+        {
+          "attack": "Media bit flip",
+          "trials": 500,
+          "accepted": 0
+        },
+        {
+          "attack": "Media truncation",
+          "trials": 500,
+          "accepted": 0
+        },
+        {
+          "attack": "Media extension",
+          "trials": 500,
+          "accepted": 0
+        },
+        {
+          "attack": "Chunk reordering",
+          "trials": 500,
+          "accepted": 0
+        },
+        {
+          "attack": "Detection label flip",
+          "trials": 500,
+          "accepted": 0
+        },
+        {
+          "attack": "Detection score edit",
+          "trials": 500,
+          "accepted": 0
+        },
+        {
+          "attack": "Attribution class change",
+          "trials": 500,
+          "accepted": 0
+        },
+        {
+          "attack": "Abstention flag flip",
+          "trials": 500,
+          "accepted": 0
+        },
+        {
+          "attack": "Probability vector edit",
+          "trials": 500,
+          "accepted": 0
+        },
+        {
+          "attack": "Threshold edit",
+          "trials": 500,
+          "accepted": 0
+        },
+        {
+          "attack": "Temperature edit",
+          "trials": 500,
+          "accepted": 0
+        },
+        {
+          "attack": "Timestamp back-dating",
+          "trials": 500,
+          "accepted": 0
+        },
+        {
+          "attack": "Model-version swap",
+          "trials": 500,
+          "accepted": 0
+        },
+        {
+          "attack": "Case identifier replay",
+          "trials": 500,
+          "accepted": 0
+        },
+        {
+          "attack": "Header count edit",
+          "trials": 500,
+          "accepted": 0
+        },
+        {
+          "attack": "Signature bit flip",
+          "trials": 500,
+          "accepted": 0
+        },
+        {
+          "attack": "Verification under wrong key",
+          "trials": 500,
+          "accepted": 0
+        },
+        {
+          "attack": "Signature transplant",
+          "trials": 500,
+          "accepted": 0
+        }
+      ]
+    }
+  ],
+  "inconsistent_producer": {
+    "suite": "ML-DSA-65",
+    "trials": 500,
+    "kinds": {
+      "class_not_argmax": {
+        "accepted_with_consistency_check": 0,
+        "accepted_signature_and_root_only": 500
+      },
+      "abstain_wrong": {
+        "accepted_with_consistency_check": 0,
+        "accepted_signature_and_root_only": 500
+      },
+      "score_not_msp": {
+        "accepted_with_consistency_check": 0,
+        "accepted_signature_and_root_only": 500
+      },
+      "detection_label_wrong": {
+        "accepted_with_consistency_check": 0,
+        "accepted_signature_and_root_only": 500
+      },
+      "probs_not_normalised": {
+        "accepted_with_consistency_check": 0,
+        "accepted_signature_and_root_only": 500
+      }
+    }
+  },
+  "domain_separation": {
+    "trials": 2000,
+    "naive_forged_accepted": 2000,
+    "domain_separated_forged_accepted": 0
+  }
+}

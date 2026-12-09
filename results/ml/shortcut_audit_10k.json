@@ -1,0 +1,28 @@
+{
+ "n_images": 40000,
+ "n_identities": 10000,
+ "raw_files": {
+  "width": 0.9993000000000001,
+  "height": 0.9982199999999999,
+  "mode": 0.55688,
+  "file_bytes": 0.7623034233333335,
+  "qtable_hash": 0.99995,
+  "n_tables": 0.56076,
+  "all_header_fields": 0.99995
+ },
+ "normalised": {
+  "mean_r": 0.58177475,
+  "mean_g": 0.570644885,
+  "mean_b": 0.563235145,
+  "std_r": 0.5235547933333333,
+  "std_g": 0.5210961916666667,
+  "std_b": 0.5198732733333333,
+  "norm_jpeg_bytes": 0.5257602433333334,
+  "all_control_stats": 0.6221040366666666
+ },
+ "fake_vs_fake_normalised_stats": {
+  "text2img_vs_inpainting": 0.8337808200000001,
+  "text2img_vs_insight": 0.85269836,
+  "inpainting_vs_insight": 0.5602461649999999
+ }
+}

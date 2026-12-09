@@ -1,0 +1,2 @@
+a63082132ba4f97a80bea76823f544493bffa8082296d62d71581a4feff1576f  /home/claude/models/clip-b32/pytorch_model.bin
+420fc189b95a1d31fa95e1cf494c25e3cead05f88480b5578c5efcebeb0db57a  /home/claude/models/resnet18/pytorch_model.bin

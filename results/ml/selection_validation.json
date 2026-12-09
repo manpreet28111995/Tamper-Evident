@@ -1,0 +1,149 @@
+{
+ "rule": "Stage A: model selection on validation identities only.\n\nThe rule below was fixed before any image of the confirmation identities was evaluated.\nCandidates are fitted on the training identities of each of five splits and scored on the\nvalidation identities of the same split. Test identities are not read.\n\nRule: take the candidate with the highest mean validation macro-F1 over seeds 0 to 4.\nEvery candidate whose paired difference to the leader has a mean smaller than one\nstandard error (over the five seeds) is treated as tied with it; among tied candidates\nthe one with the fewest input dimensions is selected.",
+ "created_utc": "2026-12-07T14:42:58Z",
+ "script_sha256": "d8a8534c7db7c9deeffff7b591da04fdc6f7157c5ebba6287327d3773efaecc7",
+ "feature_dir": "/home/claude/dff/features",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "candidates": [
+  "clip_proj",
+  "clip_last",
+  "clip_multi",
+  "full",
+  "forensic_gbm"
+ ],
+ "input_dims": {
+  "clip_proj": 512,
+  "clip_last": 768,
+  "clip_multi": 3072,
+  "full": 3150,
+  "forensic_gbm": 78
+ },
+ "val_macro_f1_by_seed": {
+  "clip_proj": [
+   0.8168985888931647,
+   0.8115051290562241,
+   0.8166655740695747,
+   0.8134790289617035,
+   0.8190436721692606
+  ],
+  "clip_last": [
+   0.8315962284727431,
+   0.8297696236844782,
+   0.8272037833417378,
+   0.8272126049137363,
+   0.8295971899382986
+  ],
+  "clip_multi": [
+   0.9385659898328651,
+   0.9285963809083705,
+   0.9366383808546263,
+   0.9327182312405272,
+   0.9346196496228734
+  ],
+  "full": [
+   0.9379172189473035,
+   0.9293582362257711,
+   0.9367671645056942,
+   0.9330997269994716,
+   0.9347475968789885
+  ],
+  "forensic_gbm": [
+   0.5110777874711826,
+   0.5094030132625847,
+   0.5131751308666695,
+   0.5182485118406024,
+   0.5153826982488169
+  ]
+ },
+ "val_macro_f1_mean": {
+  "clip_proj": 0.8155183986299855,
+  "clip_last": 0.8290758860701988,
+  "clip_multi": 0.9342277264918526,
+  "full": 0.9343779887114458,
+  "forensic_gbm": 0.5134574283379711
+ },
+ "leader": "full",
+ "paired_to_leader": {
+  "clip_proj": {
+   "mean_diff_to_leader": 0.11885959008146026,
+   "se": 0.0009421925386054755
+  },
+  "clip_last": {
+   "mean_diff_to_leader": 0.105302102641247,
+   "se": 0.0016156400515468868
+  },
+  "clip_multi": {
+   "mean_diff_to_leader": 0.000150262219593289,
+   "se": 0.0002309684238852522
+  },
+  "full": {
+   "mean_diff_to_leader": 0.0,
+   "se": 0.0
+  },
+  "forensic_gbm": {
+   "mean_diff_to_leader": 0.4209205603734746,
+   "se": 0.0020292697657978078
+  }
+ },
+ "tied_with_leader": [
+  "clip_multi",
+  "full"
+ ],
+ "selected": "clip_multi",
+ "layer_sweep_val_seed0": {
+  "1": {
+   "macro_f1": 0.5480736794390727,
+   "nll": 1.003458857536316
+  },
+  "2": {
+   "macro_f1": 0.6312527407668596,
+   "nll": 0.8539647459983826
+  },
+  "3": {
+   "macro_f1": 0.6630565743047662,
+   "nll": 0.7852758169174194
+  },
+  "4": {
+   "macro_f1": 0.7891600041113558,
+   "nll": 0.5315817594528198
+  },
+  "5": {
+   "macro_f1": 0.850976597091303,
+   "nll": 0.38506585359573364
+  },
+  "6": {
+   "macro_f1": 0.8840534621925242,
+   "nll": 0.3072582483291626
+  },
+  "7": {
+   "macro_f1": 0.9007015964738208,
+   "nll": 0.26884520053863525
+  },
+  "8": {
+   "macro_f1": 0.891654820911063,
+   "nll": 0.2802782654762268
+  },
+  "9": {
+   "macro_f1": 0.9020064235583755,
+   "nll": 0.24971343576908112
+  },
+  "10": {
+   "macro_f1": 0.8789669312375888,
+   "nll": 0.3104381263256073
+  },
+  "11": {
+   "macro_f1": 0.8519075077901934,
+   "nll": 0.3761809170246124
+  },
+  "12": {
+   "macro_f1": 0.83069382730322,
+   "nll": 0.42418450117111206
+  }
+ }
+}

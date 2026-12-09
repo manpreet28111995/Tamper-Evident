@@ -1,0 +1,26 @@
+{
+  "data_root": "data/dff/raw",
+  "classes": [
+    "wiki",
+    "text2img",
+    "inpainting",
+    "insight"
+  ],
+  "class_names": [
+    "real",
+    "text2img",
+    "inpainting",
+    "insight"
+  ],
+  "n_identities": 10000,
+  "subset_seed": 2026,
+  "chunk_identities": 250,
+  "resize": 256,
+  "crop": 224,
+  "jpeg_quality": 95,
+  "clip_dir": "models/clip-b32",
+  "feature_dir": "features/development",
+  "torch_threads": 2,
+  "_note": "Paths are relative to the repository root, where all scripts are run. clip_dir holds openai/clip-vit-base-patch32. resnet_dir holds an ImageNet-pretrained ResNetForImageClassification checkpoint (the hub identifier was not recorded; file digests are in results/model_checkpoint_sha256.txt).",
+  "resnet_dir": "models/resnet18"
+}

@@ -1,0 +1,101 @@
+{
+  "suite": "ML-DSA-65",
+  "rows": [
+    {
+      "length": 1,
+      "verified": true,
+      "verify_ms": {
+        "median": 0.045222,
+        "p05": 0.044847,
+        "p95": 0.075661,
+        "mean": 0.04951013333333333,
+        "n": 30
+      },
+      "storage_bytes": 3479
+    },
+    {
+      "length": 2,
+      "verified": true,
+      "verify_ms": {
+        "median": 0.089774,
+        "p05": 0.088805,
+        "p95": 0.103706,
+        "mean": 0.09142486666666666,
+        "n": 30
+      },
+      "storage_bytes": 6958
+    },
+    {
+      "length": 4,
+      "verified": true,
+      "verify_ms": {
+        "median": 0.180352,
+        "p05": 0.177999,
+        "p95": 0.200527,
+        "mean": 0.18545709999999999,
+        "n": 30
+      },
+      "storage_bytes": 13916
+    },
+    {
+      "length": 8,
+      "verified": true,
+      "verify_ms": {
+        "median": 0.37682,
+        "p05": 0.356187,
+        "p95": 0.408939,
+        "mean": 0.3757815666666667,
+        "n": 30
+      },
+      "storage_bytes": 27832
+    },
+    {
+      "length": 16,
+      "verified": true,
+      "verify_ms": {
+        "median": 0.872922,
+        "p05": 0.718388,
+        "p95": 1.156345,
+        "mean": 0.9022282666666667,
+        "n": 30
+      },
+      "storage_bytes": 55664
+    },
+    {
+      "length": 32,
+      "verified": true,
+      "verify_ms": {
+        "median": 1.498505,
+        "p05": 1.446478,
+        "p95": 1.786134,
+        "mean": 1.5435134666666668,
+        "n": 30
+      },
+      "storage_bytes": 111328
+    },
+    {
+      "length": 64,
+      "verified": true,
+      "verify_ms": {
+        "median": 3.014403,
+        "p05": 2.942632,
+        "p95": 3.995965,
+        "mean": 3.2606506,
+        "n": 30
+      },
+      "storage_bytes": 222656
+    },
+    {
+      "length": 128,
+      "verified": true,
+      "verify_ms": {
+        "median": 5.924971,
+        "p05": 5.859098,
+        "p95": 6.072178,
+        "mean": 5.934693433333334,
+        "n": 30
+      },
+      "storage_bytes": 445312
+    }
+  ]
+}

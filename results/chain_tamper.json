@@ -1,0 +1,43 @@
+{
+  "suite": "ML-DSA-65",
+  "length": 8,
+  "trials": 1000,
+  "attacks": [
+    {
+      "attack": "Record field edit",
+      "trials": 1000,
+      "accepted": 0
+    },
+    {
+      "attack": "Record deletion (interior)",
+      "trials": 1000,
+      "accepted": 0
+    },
+    {
+      "attack": "Record reordering",
+      "trials": 1000,
+      "accepted": 0
+    },
+    {
+      "attack": "Signature substitution",
+      "trials": 1000,
+      "accepted": 0
+    },
+    {
+      "attack": "Bundle root substitution",
+      "trials": 1000,
+      "accepted": 0
+    },
+    {
+      "attack": "Foreign record insertion",
+      "trials": 1000,
+      "accepted": 0
+    },
+    {
+      "attack": "Tail truncation",
+      "trials": 1000,
+      "accepted": 1000
+    }
+  ],
+  "benign_accepted": 1000
+}

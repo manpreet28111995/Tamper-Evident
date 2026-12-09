@@ -1,0 +1,19 @@
+\begin{table}
+\caption{Validly signed but inconsistent bundles accepted (accepted/trials).}
+\label{tab:inconsistent}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{4.3cm}cc}
+\toprule
+Inconsistency & \shortstack{Signature\\only} & \shortstack{With\\check} \\
+\midrule
+Class is not the arg max (synthetic) & 500/500 & 0/500 \\
+Abstention flag contradicts score and threshold (synthetic) & 500/500 & 0/500 \\
+Score differs from maximum probability (synthetic) & 500/500 & 0/500 \\
+Detection label contradicts class (synthetic) & 500/500 & 0/500 \\
+Probabilities do not sum to one (synthetic) & 500/500 & 0/500 \\
+Abstention flag flipped (DFF) & 400/400 & 0/400 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,143 @@
+loaded 40000 images, 10000 identities; class counts [10000, 10000, 10000, 10000]
+    l2=0.0001 val_nll=0.4611
+    l2=0.001 val_nll=0.4542
+    l2=0.01 val_nll=0.4664
+ID seed=0 clip_proj     cal macroF1=0.8163 AUROC=0.9721 ECE=0.0067 (5s)
+    l2=0.0001 val_nll=0.4504
+    l2=0.001 val_nll=0.4278
+    l2=0.01 val_nll=0.4263
+ID seed=0 clip_last     cal macroF1=0.8284 AUROC=0.9759 ECE=0.0070 (5s)
+    l2=0.0001 val_nll=0.3559
+    l2=0.001 val_nll=0.2155
+    l2=0.01 val_nll=0.1756
+ID seed=0 clip_multi    cal macroF1=0.9370 AUROC=0.9962 ECE=0.0074 (43s)
+    l2=0.0001 val_nll=1.1467
+    l2=0.001 val_nll=1.1527
+    l2=0.01 val_nll=1.1771
+ID seed=0 forensic      cal macroF1=0.4990 AUROC=0.7093 ECE=0.0311 (1s)
+    l2=0.0001 val_nll=0.3582
+    l2=0.001 val_nll=0.2151
+    l2=0.01 val_nll=0.1743
+ID seed=0 full          cal macroF1=0.9379 AUROC=0.9962 ECE=0.0090 (32s)
+ID seed=0 forensic_gbm  cal macroF1=0.5160 AUROC=0.7494 ECE=0.0149 (3s)
+ID seed=0 meta_gbm      cal macroF1=0.5148 AUROC=1.0000 ECE=0.0205 (1s)
+ID seed=0 stats_gbm     cal macroF1=0.3805 AUROC=0.6175 ECE=0.0238 (0s)
+ID seed=1 clip_proj     cal macroF1=0.8166 AUROC=0.9719 ECE=0.0124 (1s)
+ID seed=1 clip_last     cal macroF1=0.8307 AUROC=0.9747 ECE=0.0050 (1s)
+ID seed=1 clip_multi    cal macroF1=0.9284 AUROC=0.9958 ECE=0.0081 (14s)
+ID seed=1 forensic      cal macroF1=0.4937 AUROC=0.6917 ECE=0.0320 (0s)
+ID seed=1 full          cal macroF1=0.9302 AUROC=0.9958 ECE=0.0041 (11s)
+ID seed=1 forensic_gbm  cal macroF1=0.5176 AUROC=0.7410 ECE=0.0111 (4s)
+ID seed=1 meta_gbm      cal macroF1=0.5210 AUROC=1.0000 ECE=0.0159 (1s)
+ID seed=1 stats_gbm     cal macroF1=0.3915 AUROC=0.6211 ECE=0.0169 (1s)
+ID seed=2 clip_proj     cal macroF1=0.8133 AUROC=0.9731 ECE=0.0112 (2s)
+ID seed=2 clip_last     cal macroF1=0.8276 AUROC=0.9768 ECE=0.0075 (2s)
+ID seed=2 clip_multi    cal macroF1=0.9376 AUROC=0.9964 ECE=0.0058 (9s)
+ID seed=2 forensic      cal macroF1=0.5018 AUROC=0.7043 ECE=0.0291 (0s)
+ID seed=2 full          cal macroF1=0.9362 AUROC=0.9964 ECE=0.0060 (10s)
+ID seed=2 forensic_gbm  cal macroF1=0.5159 AUROC=0.7492 ECE=0.0160 (3s)
+ID seed=2 meta_gbm      cal macroF1=0.5135 AUROC=1.0000 ECE=0.0197 (1s)
+ID seed=2 stats_gbm     cal macroF1=0.3737 AUROC=0.6198 ECE=0.0284 (1s)
+ID seed=3 clip_proj     cal macroF1=0.8094 AUROC=0.9719 ECE=0.0077 (2s)
+ID seed=3 clip_last     cal macroF1=0.8286 AUROC=0.9754 ECE=0.0123 (1s)
+ID seed=3 clip_multi    cal macroF1=0.9334 AUROC=0.9964 ECE=0.0048 (9s)
+ID seed=3 forensic      cal macroF1=0.5042 AUROC=0.7025 ECE=0.0298 (0s)
+ID seed=3 full          cal macroF1=0.9341 AUROC=0.9964 ECE=0.0050 (10s)
+ID seed=3 forensic_gbm  cal macroF1=0.5164 AUROC=0.7463 ECE=0.0133 (2s)
+ID seed=3 meta_gbm      cal macroF1=0.5108 AUROC=1.0000 ECE=0.0232 (1s)
+ID seed=3 stats_gbm     cal macroF1=0.3786 AUROC=0.6213 ECE=0.0268 (0s)
+ID seed=4 clip_proj     cal macroF1=0.8194 AUROC=0.9750 ECE=0.0082 (2s)
+ID seed=4 clip_last     cal macroF1=0.8351 AUROC=0.9784 ECE=0.0082 (1s)
+ID seed=4 clip_multi    cal macroF1=0.9393 AUROC=0.9969 ECE=0.0067 (9s)
+ID seed=4 forensic      cal macroF1=0.5019 AUROC=0.7063 ECE=0.0281 (0s)
+ID seed=4 full          cal macroF1=0.9418 AUROC=0.9970 ECE=0.0088 (9s)
+ID seed=4 forensic_gbm  cal macroF1=0.5231 AUROC=0.7585 ECE=0.0147 (3s)
+ID seed=4 meta_gbm      cal macroF1=0.5185 AUROC=1.0000 ECE=0.0181 (1s)
+ID seed=4 stats_gbm     cal macroF1=0.3739 AUROC=0.6204 ECE=0.0283 (1s)
+LOGO seed=0 g=1 clip_proj      detAUROC=0.849 rejAUROC(msp/maha/energy)=0.568/0.625/0.666 (3s)
+LOGO seed=0 g=1 clip_last      detAUROC=0.867 rejAUROC(msp/maha/energy)=0.572/0.588/0.658 (2s)
+LOGO seed=0 g=1 clip_multi     detAUROC=0.965 rejAUROC(msp/maha/energy)=0.638/0.643/0.710 (16s)
+LOGO seed=0 g=1 forensic_gbm   detAUROC=0.581 rejAUROC(msp/maha/energy)=0.537/0.445/0.447 (2s)
+LOGO seed=0 g=1 full           detAUROC=0.966 rejAUROC(msp/maha/energy)=0.636/0.643/0.707 (13s)
+LOGO seed=0 g=2 clip_proj      detAUROC=0.956 rejAUROC(msp/maha/energy)=0.560/0.590/0.594 (2s)
+LOGO seed=0 g=2 clip_last      detAUROC=0.964 rejAUROC(msp/maha/energy)=0.578/0.489/0.602 (2s)
+LOGO seed=0 g=2 clip_multi     detAUROC=0.990 rejAUROC(msp/maha/energy)=0.632/0.486/0.650 (11s)
+LOGO seed=0 g=2 forensic_gbm   detAUROC=0.694 rejAUROC(msp/maha/energy)=0.547/0.499/0.543 (2s)
+LOGO seed=0 g=2 full           detAUROC=0.990 rejAUROC(msp/maha/energy)=0.633/0.485/0.652 (12s)
+LOGO seed=0 g=3 clip_proj      detAUROC=0.917 rejAUROC(msp/maha/energy)=0.594/0.614/0.505 (3s)
+LOGO seed=0 g=3 clip_last      detAUROC=0.929 rejAUROC(msp/maha/energy)=0.611/0.537/0.537 (2s)
+LOGO seed=0 g=3 clip_multi     detAUROC=0.970 rejAUROC(msp/maha/energy)=0.687/0.571/0.630 (14s)
+LOGO seed=0 g=3 forensic_gbm   detAUROC=0.648 rejAUROC(msp/maha/energy)=0.505/0.543/0.476 (2s)
+LOGO seed=0 g=3 full           detAUROC=0.970 rejAUROC(msp/maha/energy)=0.689/0.573/0.630 (12s)
+LOGO seed=1 g=1 clip_proj      detAUROC=0.846 rejAUROC(msp/maha/energy)=0.568/0.617/0.666 (3s)
+LOGO seed=1 g=1 clip_last      detAUROC=0.853 rejAUROC(msp/maha/energy)=0.572/0.595/0.646 (2s)
+LOGO seed=1 g=1 clip_multi     detAUROC=0.961 rejAUROC(msp/maha/energy)=0.636/0.643/0.709 (15s)
+LOGO seed=1 g=1 forensic_gbm   detAUROC=0.595 rejAUROC(msp/maha/energy)=0.544/0.449/0.447 (2s)
+LOGO seed=1 g=1 full           detAUROC=0.962 rejAUROC(msp/maha/energy)=0.635/0.644/0.706 (12s)
+LOGO seed=1 g=2 clip_proj      detAUROC=0.957 rejAUROC(msp/maha/energy)=0.549/0.583/0.577 (3s)
+LOGO seed=1 g=2 clip_last      detAUROC=0.963 rejAUROC(msp/maha/energy)=0.564/0.475/0.589 (2s)
+LOGO seed=1 g=2 clip_multi     detAUROC=0.989 rejAUROC(msp/maha/energy)=0.611/0.487/0.624 (14s)
+LOGO seed=1 g=2 forensic_gbm   detAUROC=0.673 rejAUROC(msp/maha/energy)=0.556/0.499/0.446 (2s)
+LOGO seed=1 g=2 full           detAUROC=0.989 rejAUROC(msp/maha/energy)=0.612/0.486/0.625 (12s)
+LOGO seed=1 g=3 clip_proj      detAUROC=0.915 rejAUROC(msp/maha/energy)=0.602/0.611/0.523 (2s)
+LOGO seed=1 g=3 clip_last      detAUROC=0.923 rejAUROC(msp/maha/energy)=0.609/0.547/0.544 (2s)
+LOGO seed=1 g=3 clip_multi     detAUROC=0.963 rejAUROC(msp/maha/energy)=0.679/0.555/0.627 (12s)
+LOGO seed=1 g=3 forensic_gbm   detAUROC=0.639 rejAUROC(msp/maha/energy)=0.523/0.548/0.510 (2s)
+LOGO seed=1 g=3 full           detAUROC=0.963 rejAUROC(msp/maha/energy)=0.682/0.554/0.629 (11s)
+LOGO seed=2 g=1 clip_proj      detAUROC=0.853 rejAUROC(msp/maha/energy)=0.575/0.618/0.677 (2s)
+LOGO seed=2 g=1 clip_last      detAUROC=0.863 rejAUROC(msp/maha/energy)=0.568/0.592/0.658 (2s)
+LOGO seed=2 g=1 clip_multi     detAUROC=0.970 rejAUROC(msp/maha/energy)=0.624/0.645/0.708 (15s)
+LOGO seed=2 g=1 forensic_gbm   detAUROC=0.590 rejAUROC(msp/maha/energy)=0.537/0.446/0.556 (2s)
+LOGO seed=2 g=1 full           detAUROC=0.970 rejAUROC(msp/maha/energy)=0.623/0.649/0.706 (12s)
+LOGO seed=2 g=2 clip_proj      detAUROC=0.962 rejAUROC(msp/maha/energy)=0.544/0.588/0.572 (2s)
+LOGO seed=2 g=2 clip_last      detAUROC=0.967 rejAUROC(msp/maha/energy)=0.559/0.482/0.581 (2s)
+LOGO seed=2 g=2 clip_multi     detAUROC=0.990 rejAUROC(msp/maha/energy)=0.619/0.487/0.635 (14s)
+LOGO seed=2 g=2 forensic_gbm   detAUROC=0.690 rejAUROC(msp/maha/energy)=0.543/0.496/0.459 (2s)
+LOGO seed=2 g=2 full           detAUROC=0.990 rejAUROC(msp/maha/energy)=0.619/0.486/0.636 (12s)
+LOGO seed=2 g=3 clip_proj      detAUROC=0.913 rejAUROC(msp/maha/energy)=0.605/0.601/0.529 (2s)
+LOGO seed=2 g=3 clip_last      detAUROC=0.922 rejAUROC(msp/maha/energy)=0.616/0.541/0.552 (2s)
+LOGO seed=2 g=3 clip_multi     detAUROC=0.965 rejAUROC(msp/maha/energy)=0.695/0.560/0.647 (13s)
+LOGO seed=2 g=3 forensic_gbm   detAUROC=0.652 rejAUROC(msp/maha/energy)=0.519/0.545/0.513 (3s)
+LOGO seed=2 g=3 full           detAUROC=0.965 rejAUROC(msp/maha/energy)=0.697/0.560/0.647 (12s)
+LOGO seed=3 g=1 clip_proj      detAUROC=0.837 rejAUROC(msp/maha/energy)=0.555/0.618/0.646 (2s)
+LOGO seed=3 g=1 clip_last      detAUROC=0.856 rejAUROC(msp/maha/energy)=0.552/0.589/0.629 (2s)
+LOGO seed=3 g=1 clip_multi     detAUROC=0.960 rejAUROC(msp/maha/energy)=0.634/0.634/0.710 (14s)
+LOGO seed=3 g=1 forensic_gbm   detAUROC=0.591 rejAUROC(msp/maha/energy)=0.547/0.429/0.562 (1s)
+LOGO seed=3 g=1 full           detAUROC=0.961 rejAUROC(msp/maha/energy)=0.632/0.637/0.706 (13s)
+LOGO seed=3 g=2 clip_proj      detAUROC=0.959 rejAUROC(msp/maha/energy)=0.564/0.591/0.593 (2s)
+LOGO seed=3 g=2 clip_last      detAUROC=0.966 rejAUROC(msp/maha/energy)=0.578/0.486/0.601 (2s)
+LOGO seed=3 g=2 clip_multi     detAUROC=0.990 rejAUROC(msp/maha/energy)=0.614/0.488/0.635 (13s)
+LOGO seed=3 g=2 forensic_gbm   detAUROC=0.693 rejAUROC(msp/maha/energy)=0.556/0.507/0.447 (2s)
+LOGO seed=3 g=2 full           detAUROC=0.990 rejAUROC(msp/maha/energy)=0.615/0.486/0.636 (12s)
+LOGO seed=3 g=3 clip_proj      detAUROC=0.911 rejAUROC(msp/maha/energy)=0.601/0.610/0.515 (2s)
+LOGO seed=3 g=3 clip_last      detAUROC=0.922 rejAUROC(msp/maha/energy)=0.609/0.540/0.542 (2s)
+LOGO seed=3 g=3 clip_multi     detAUROC=0.970 rejAUROC(msp/maha/energy)=0.689/0.570/0.633 (13s)
+LOGO seed=3 g=3 forensic_gbm   detAUROC=0.644 rejAUROC(msp/maha/energy)=0.510/0.555/0.478 (2s)
+LOGO seed=3 g=3 full           detAUROC=0.970 rejAUROC(msp/maha/energy)=0.691/0.571/0.634 (13s)
+LOGO seed=4 g=1 clip_proj      detAUROC=0.858 rejAUROC(msp/maha/energy)=0.561/0.639/0.650 (3s)
+LOGO seed=4 g=1 clip_last      detAUROC=0.872 rejAUROC(msp/maha/energy)=0.570/0.600/0.643 (2s)
+LOGO seed=4 g=1 clip_multi     detAUROC=0.968 rejAUROC(msp/maha/energy)=0.626/0.644/0.702 (14s)
+LOGO seed=4 g=1 forensic_gbm   detAUROC=0.572 rejAUROC(msp/maha/energy)=0.549/0.444/0.567 (1s)
+LOGO seed=4 g=1 full           detAUROC=0.968 rejAUROC(msp/maha/energy)=0.626/0.645/0.699 (11s)
+LOGO seed=4 g=2 clip_proj      detAUROC=0.959 rejAUROC(msp/maha/energy)=0.576/0.588/0.600 (2s)
+LOGO seed=4 g=2 clip_last      detAUROC=0.964 rejAUROC(msp/maha/energy)=0.588/0.491/0.607 (2s)
+LOGO seed=4 g=2 clip_multi     detAUROC=0.991 rejAUROC(msp/maha/energy)=0.629/0.488/0.648 (15s)
+LOGO seed=4 g=2 forensic_gbm   detAUROC=0.691 rejAUROC(msp/maha/energy)=0.535/0.500/0.464 (2s)
+LOGO seed=4 g=2 full           detAUROC=0.991 rejAUROC(msp/maha/energy)=0.630/0.485/0.650 (13s)
+LOGO seed=4 g=3 clip_proj      detAUROC=0.916 rejAUROC(msp/maha/energy)=0.596/0.610/0.511 (2s)
+LOGO seed=4 g=3 clip_last      detAUROC=0.926 rejAUROC(msp/maha/energy)=0.611/0.542/0.545 (2s)
+LOGO seed=4 g=3 clip_multi     detAUROC=0.970 rejAUROC(msp/maha/energy)=0.700/0.562/0.644 (13s)
+LOGO seed=4 g=3 forensic_gbm   detAUROC=0.660 rejAUROC(msp/maha/energy)=0.506/0.540/0.478 (2s)
+LOGO seed=4 g=3 full           detAUROC=0.970 rejAUROC(msp/maha/energy)=0.703/0.565/0.645 (11s)
+layer 1: macroF1=0.5457 AUROC=0.7611
+layer 2: macroF1=0.6377 AUROC=0.8261
+layer 3: macroF1=0.6700 AUROC=0.8516
+layer 4: macroF1=0.7867 AUROC=0.9439
+layer 5: macroF1=0.8499 AUROC=0.9776
+layer 6: macroF1=0.8858 AUROC=0.9860
+layer 7: macroF1=0.9008 AUROC=0.9888
+layer 8: macroF1=0.8930 AUROC=0.9886
+layer 9: macroF1=0.9088 AUROC=0.9929
+layer 10: macroF1=0.8841 AUROC=0.9895
+layer 11: macroF1=0.8527 AUROC=0.9822
+layer 12: macroF1=0.8312 AUROC=0.9764

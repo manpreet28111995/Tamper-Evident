@@ -1,0 +1,18 @@
+\begin{table}
+\caption{Detection of the held-out generator as non-real (AUROC, mean over five seeds).}
+\label{tab:logo-det}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{3.6cm}ccc}
+\toprule
+Model & text2img & inpainting & insight \\
+\midrule
+CLIP projection, linear probe & 0.839 & 0.959 & 0.909 \\
+CLIP last layer & 0.854 & 0.965 & 0.919 \\
+CLIP layers 6, 8, 10, 12 & 0.963 & 0.990 & 0.964 \\
+CLIP layers and forensic statistics & 0.963 & 0.990 & 0.964 \\
+Forensic statistics, boosting & 0.579 & 0.693 & 0.658 \\
+\bottomrule
+\end{tabular}
+\end{table}

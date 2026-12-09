@@ -1,0 +1,62 @@
+{
+ "feature_set": "clip_multi",
+ "n_images": 400,
+ "n_identities": 100,
+ "threshold": 0.6141466498374939,
+ "temperature": 0.9174938797950745,
+ "abstained": 14,
+ "benign_accepted": 400,
+ "media_bytes_median": 35992.0,
+ "bundle_bytes": 3516,
+ "build_ms": {
+  "median": 0.18958500049848226,
+  "p95": 0.3800294502525501
+ },
+ "verify_ms": {
+  "median": 0.13197699990996625,
+  "p95": 0.2200437500960106
+ },
+ "tamper": {
+  "Media bit flip": {
+   "trials": 400,
+   "accepted": 0
+  },
+  "Detection label flip": {
+   "trials": 400,
+   "accepted": 0
+  },
+  "Attribution class change": {
+   "trials": 400,
+   "accepted": 0
+  },
+  "Abstention flag flip": {
+   "trials": 400,
+   "accepted": 0
+  },
+  "Probability vector edit": {
+   "trials": 400,
+   "accepted": 0
+  },
+  "Threshold edit": {
+   "trials": 400,
+   "accepted": 0
+  },
+  "Temperature edit": {
+   "trials": 400,
+   "accepted": 0
+  },
+  "Bundle replay on another image": {
+   "trials": 400,
+   "accepted": 0
+  },
+  "Verification under wrong key": {
+   "trials": 400,
+   "accepted": 0
+  }
+ },
+ "inconsistent_abstain_signed": {
+  "trials": 400,
+  "accepted_with_check": 0,
+  "accepted_signature_root_only": 400
+ }
+}

@@ -1,0 +1,44 @@
+loaded wiki 10000
+loaded text2img 10000
+loaded inpainting 10000
+loaded insight 10000
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 48892.39it/s]
+500/10000 identities, 56s
+750/10000 identities, 108s
+1000/10000 identities, 164s
+1250/10000 identities, 224s
+1500/10000 identities, 327s
+1750/10000 identities, 458s
+2000/10000 identities, 547s
+2250/10000 identities, 602s
+2500/10000 identities, 660s
+2750/10000 identities, 715s
+3000/10000 identities, 772s
+3250/10000 identities, 830s
+3500/10000 identities, 886s
+3750/10000 identities, 946s
+4000/10000 identities, 1003s
+4250/10000 identities, 1058s
+4500/10000 identities, 1116s
+4750/10000 identities, 1173s
+5000/10000 identities, 1231s
+5250/10000 identities, 1290s
+5500/10000 identities, 1347s
+5750/10000 identities, 1400s
+6000/10000 identities, 1457s
+6250/10000 identities, 1517s
+6500/10000 identities, 1576s
+6750/10000 identities, 1632s
+7000/10000 identities, 1690s
+7250/10000 identities, 1749s
+7500/10000 identities, 1809s
+7750/10000 identities, 1870s
+8000/10000 identities, 1926s
+8250/10000 identities, 1986s
+8500/10000 identities, 2044s
+8750/10000 identities, 2104s
+9000/10000 identities, 2164s
+9250/10000 identities, 2221s
+9500/10000 identities, 2282s
+9750/10000 identities, 2338s
+10000/10000 identities, 2396s

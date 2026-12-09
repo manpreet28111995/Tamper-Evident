@@ -1,0 +1,17 @@
+\begin{table}
+\caption{Key and signature sizes (bytes) and median timings (ms).}
+\label{tab:prim}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrrr}
+\toprule
+Scheme & PK & SK & Sig. & Sign & Verify \\
+\midrule
+Ed25519 & 32 & 32 & 64 & 0.027 & 0.088 \\
+ML-DSA-44 & 1312 & 2560 & 2420 & 0.062 & 0.031 \\
+ML-DSA-65 & 1952 & 4032 & 3309 & 0.082 & 0.036 \\
+ML-DSA-87 & 2592 & 4896 & 4627 & 0.122 & 0.055 \\
+\bottomrule
+\end{tabular}
+\end{table}

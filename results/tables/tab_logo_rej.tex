@@ -1,0 +1,28 @@
+\begin{table*}
+\caption{Rejection of the held-out generator by the proposed model, mean over five seeds.}
+\label{tab:logo-rej}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{llcccc}
+\toprule
+Held-out & Score & Rejection AUROC & Known accepted & Unknown accepted & Accepted and misattributed \\
+\midrule
+text2img & MSP, uncalibrated & 0.629 & 0.947 & 0.905 & 0.761 \\
+ & MSP, calibrated & 0.629 & 0.947 & 0.905 & 0.761 \\
+ & Energy & 0.707 & 0.946 & 0.873 & 0.729 \\
+ & Mahalanobis & 0.643 & 0.955 & 0.950 & 0.775 \\
+\midrule
+inpainting & MSP, uncalibrated & 0.612 & 0.946 & 0.840 & 0.811 \\
+ & MSP, calibrated & 0.612 & 0.946 & 0.841 & 0.812 \\
+ & Energy & 0.631 & 0.947 & 0.731 & 0.715 \\
+ & Mahalanobis & 0.481 & 0.952 & 0.963 & 0.901 \\
+\midrule
+insight & MSP, uncalibrated & 0.687 & 0.948 & 0.810 & 0.638 \\
+ & MSP, calibrated & 0.688 & 0.948 & 0.809 & 0.637 \\
+ & Energy & 0.631 & 0.947 & 0.886 & 0.677 \\
+ & Mahalanobis & 0.563 & 0.953 & 0.931 & 0.698 \\
+
+\bottomrule
+\end{tabular}
+\end{table*}
